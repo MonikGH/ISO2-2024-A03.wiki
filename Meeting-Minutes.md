@@ -18,13 +18,13 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **Discussion:**
   - The team reviewed the full project statement, taking note of key objectives. We spent time identifying the scope of the project, recognizing the core functionalities we need to implement.
   - The group debated the best approach for structuring our workflow and how to break down the project into manageable phases.
-  - **Outcome:** The team established a clear understanding of the project goals and identified the first steps to take. Additionally, we keep some doubts in the statement that require clarification, which we will address with the teacher.
+- **Outcome:** The team established a clear understanding of the project goals and identified the first steps to take. Additionally, we keep some doubts in the statement that require clarification, which we will address with the teacher.
 
 ### Task 2: Forming Work Pairs
 - **Discussion:**
   - To maximize efficiency and ensure a balanced workload, the team discussed each member’s strengths and areas for growth. We considered factors such as experience with specific technologies, past collaboration, and personal preferences for the type of work.
   - By forming complementary pairs, we aimed to ensure that each team would have the necessary technical skills and domain knowledge to tackle their assigned tasks.
-  - **Outcome:** The following pairs were formed:
+- **Outcome:** The following pairs were formed:
     - Mónica & Rodrigo.
     - Carlos & Antonio.
     - Alban & Daniel.
@@ -33,7 +33,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **Discussion:**
   - The GitHub project created was set up with access permissions for all team members. 
   - The Kanban board was introduced to help us manage tasks more effectively. We discussed how to break down work into milestones and how to track our progress using issues and labels.
-  - **Outcome:** The GitHub project repository was created with all necessary configurations, including:
+- **Outcome:** The GitHub project repository was created with all necessary configurations, including:
     - Considering of setting up branches for different features to keep it easier to follow our work.
     - Using the Kanban board for task tracking, assigning milestones, and linking issues to the corresponding tasks.
     - Clear understanding of commits, pull requests and more information about GitHub in order to keep it updated.
@@ -42,10 +42,15 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **Discussion:**
   - The team encountered some uncertainties regarding the use of Visual Paradigm, particularly how to integrate it with our project management workflow. We were unsure about the capabilities of the tool in terms of collaborative design and real-time tracking of tasks within it.
   - To address this, we decided to research how Visual Paradigm Online could be linked to our GitHub repository, potentially enabling better traceability and synchronization between design and development tasks.
-  - **Outcome:** The team assigned a new task to investigate Visual Paradigm’s integration features. This includes exploring:
+- **Outcome:** The team assigned a new task to investigate Visual Paradigm’s integration features. This includes exploring:
     - Whether multiple team members can collaborate on the same diagram simultaneously.
     - How to track changes and maintain version control of our UML diagrams.
     - The potential to automate task updates in Visual Paradigm with changes made in GitHub.
+
+### Task 5: Election of secretary
+- **Discussion:**
+  - The team discussed the need for a secretary to assist the leader with administrative and organizational duties, managing communications and helping on documentation.
+- **Outcome:** At the end, Daniel Sánchez Castro was elected.
 
 ## 3. Next Steps
 - **Tasks to be completed:**
@@ -58,7 +63,6 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 
 ## 5. Adjournment
 The meeting was adjourned at 17:00.
-
 ---
 
 **Prepared by:**  
