@@ -61,12 +61,10 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **Time:** 13:00
 
 ## 5. Adjournment
-The meeting was adjourned at 17:00.
----
-
-**Prepared by:**  
-Mónica Novillo González  
-08/10/2024
+- **The meeting was adjourned at 17:00**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 08/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #2 - 17/10/2024
 [ISO's weekly meetings_10-17-24.csv](https://github.com/user-attachments/files/17445251/ISO.s.weekly.meetings_10-17-24.csv)
@@ -94,12 +92,10 @@ Since our team did not have enough time that day to complete all the planned tas
 - **Time:** 10:00
 
 ## 5. Adjournment
-The meeting was adjourned at 11:18.
----
-
-**Prepared by:**  
-Mónica Novillo González  
-17/10/2024
+- **The meeting was adjourned at 11:18**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 17/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #3 - 19/10/2024 (EXTRAORDINARY MEETING)
 [Meeting 19_10_10-19-24.csv](https://github.com/user-attachments/files/17445279/Meeting.19_10_10-19-24.csv)
