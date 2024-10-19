@@ -1,5 +1,12 @@
 # Meeting Minutes #1 - 08/10/2024
 [ISO's weekly meetings_10-08-24.csv](https://github.com/user-attachments/files/17445240/ISO.s.weekly.meetings_10-08-24.csv)
+### Participants (6)
+- MÓNICA NOVILLO   GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+- ALBAN BULLA
 
 ## 1. Call to Order
 The meeting was called to order at 16:00 by Mónica Novillo González.
@@ -63,6 +70,12 @@ Mónica Novillo González
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #2 - 17/10/2024
 [ISO's weekly meetings_10-17-24.csv](https://github.com/user-attachments/files/17445251/ISO.s.weekly.meetings_10-17-24.csv)
+### Participants (5)
+- MÓNICA NOVILLO   GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
 
 ## 1. Call to Order
 The meeting was called to order at 10:15 by Mónica Novillo González.
@@ -87,3 +100,31 @@ The meeting was adjourned at 11:18.
 **Prepared by:**  
 Mónica Novillo González  
 17/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #3 - 19/10/2024 (EXTRAORDINARY MEETING)
+[Meeting 19_10_10-19-24.csv](https://github.com/user-attachments/files/17445279/Meeting.19_10_10-19-24.csv)
+### Participants (5)
+- MÓNICA NOVILLO   GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 10:00 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Changing the way we express Functional Requirements
+- **Discussion:**
+  -  The team realized that the functional requirements were not numbered, which made it more difficult to reference them efficiently. We agreed that numbering them was essential for clarity and easier tracking.
+- **Outcome:**  The team organized the functional requirements by actor and assigned numbers to each, improving clarity and making future references more clear.
+
+### Task 2: Realization of the Need for Both a Client and Server Application
+
+### Task 3: Changing the way we expresses the mapping from Functional Requirements
+- **Discussion:**
+  -   The team realized that the current way of displaying the use cases was not ideal, as it involved too much text for something straightforward since each functional requirement corresponds to one use case. This made the process unnecessarily complex.
+- **Outcome:**  The team decided to create a new issue for Iteration #0 to simplify this process by creating two tables: one for the client application and another for the server application. Each table will show the functional requirement mapped to a single use case, along with the assigned priority and estimated effort for the task. The format will follow the structure used in class exercises:
+![image](https://github.com/user-attachments/assets/e6eec87b-2a83-4bf4-89bb-f9d9d7f37df3)
+
+## IT IS NOT ENDED YET BUT I HAVE TO GO
