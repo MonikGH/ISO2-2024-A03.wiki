@@ -1,28 +1,33 @@
-# Requirements:
-* Configure projects to create a data asset map for one or more business processes
-* Propose data to the data map
-* Select and incorporate data stakeholders as specific project collaborators, enabling them to 
-execute each project, describing the security aspects they must have to access the data
-* Identify the data included in the project, classifying and categorizing them appropriately or 
-approving proposals made by other stakeholders
-* Select data sources from where to identify data
-* Approve or reject the results of the corresponding workflows
-* Assign tasks to stakeholders through a ticketing system
-* Finalize projects
-* Propose data to the data map
-* Propose metadata for identified data, being able to use data discovery functionalities in data 
-repositories
-* Request data quality reports
-* Manage access permissions for different types of users (stakeholders, managers, etc.) to 
-access resources managed by the tool
-* Perform data quality measurements on data asset maps
-* Perform data quality evaluations on data asset maps
-* Prepare data quality reports on data asset maps for those who request it
-* Access metadata and different types of assets, considering the security restrictions they may 
-have
+# Functional Requirements:
+## Data owners:
+* **FR1**: Configure projects to create a data asset map for one or more business processes.
+* **FR2**: Select and incorporate data stakeholders as specific project collaborators, enabling them to execute each project, describing the security aspects they must have to access the data.
+* **FR3**: Identify the data included in the project, classifying and categorizing them appropriately or approving proposals made by other stakeholders.
+* **FR4**: Select data sources from where to identify data.
+* **FR5**: Approve or reject the results of the corresponding workflows.
+* **FR6**: Assign tasks to stakeholders through a ticketing system.
+* **FR7**: Finalize projects.
+
+## Data stakeholders:
+* **FR8**: Propose data to the data map.
+* **FR9**: Propose metadata for identified data, being able to use data discovery functionalities in data repositories.
+* **FR10**: Request data quality reports.
+
+## Security managers:
+* **FR11**: Manage access permissions for different types of users (stakeholders, managers, etc.) to access resources managed by the tool.
+´
+## Data quality managers:
+* **FR12**: Perform data quality measurements on data asset maps.
+* **FR13**: Perform data quality evaluations on data asset maps.
+* **FR14**: Prepare data quality reports on data asset maps for those who request it.
+
+## Metadata users:
+* **FR15**: Access metadata and different types of assets, considering the security restrictions they may have.
+
+Once all functinal requirements have been identified, we map them in use cases following that one functional requirement will be mapped to one use case (1:1). Since it is required to develop two systems: client and server, for each use case in the client application it will exist also in the server application.
+In addition, we will assign three different levels of priority to this use cases, taking into account that Visual Paradigm only allow us to select between high(1), medium(2) or low (3) priority.
 
 # Use Cases
-
 ## 1. Configure Project to Create a Data Asset Map
 
 ### Actors:
