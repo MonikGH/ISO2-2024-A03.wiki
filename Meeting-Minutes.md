@@ -1,13 +1,5 @@
 # Meeting Minutes #1 - 08/10/2024
-
-**Time:** 16:00  
-**Participants:**  
-- Mónica Novillo González  
-- Daniel Sánchez Castro  
-- Carlos Naranjo Calderón  
-- Antonio Huertos Soto  
-- Rodrigo Palomares Céspedes  
-- Alban Bulla
+[ISO's weekly meetings_10-08-24.csv](https://github.com/user-attachments/files/17445240/ISO.s.weekly.meetings_10-08-24.csv)
 
 ## 1. Call to Order
 The meeting was called to order at 16:00 by Mónica Novillo González.
@@ -70,9 +62,7 @@ Mónica Novillo González
 08/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #2 - 17/10/2024
-
-[ISO's weekly meetings - Informe de asistencia 10-17-24.csv](https://github.com/user-attachments/files/17445080/ISO.s.weekly.meetings.-.Informe.de.asistencia.10-17-24.csv)
-
+[ISO's weekly meetings_10-17-24.csv](https://github.com/user-attachments/files/17445251/ISO.s.weekly.meetings_10-17-24.csv)
 
 ## 1. Call to Order
 The meeting was called to order at 10:15 by Mónica Novillo González.
@@ -84,7 +74,7 @@ The meeting was called to order at 10:15 by Mónica Novillo González.
 - **Outcome:**  The team collaboratively identified the functional requirements and mapped them to the use cases in a 1:1 relationship. During the meeting, we also established a prioritization system. Since Visual Paradigm allows only three priority levels {High, Medium, Low}, we assigned priorities from 1 to 3, where 1 corresponds to High and 3 to Low.
 
 ## 3. Next Steps
-    - Since our team did not have enough time that day to complete all the planned tasks, we decided to schedule another meeting before our weekly session to address the remaining issues. No specific tasks were assigned during this meeting due to time constraints.
+Since our team did not have enough time that day to complete all the planned tasks, we decided to schedule another meeting before our weekly session to address the remaining issues. No specific tasks were assigned during this meeting due to time constraints.
 
 ## 4. Next Meeting
 - **Date:** 19/10/2024  
