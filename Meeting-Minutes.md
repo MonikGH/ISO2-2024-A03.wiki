@@ -57,8 +57,8 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
   - **GitHub Milestones and Issues:** Each team member must update their respective milestones and ensure issues are clearly defined with proper assignments.
   - **Project Scoping:** Clarify our doubts in the project statement with the teacher to ensure our project plan aligns with the expected one.
 ## 4. Next Meeting
-- **Date:** 15/10/2024  
-- **Time:** 13:00
+- **Date:** 17/10/2024  
+- **Time:** 10:15
 
 ## 5. Adjournment
 - **The meeting was adjourned at 17:00**.
@@ -116,11 +116,40 @@ The meeting was called to order at 10:00 by Mónica Novillo González.
 - **Outcome:**  The team organized the functional requirements by actor and assigned numbers to each, improving clarity and making future references more clear.
 
 ### Task 2: Realization of the Need for Both a Client and Server Application
-
+- **Discussion:**
+  -   The team realized that the tool needs to be multi-device and follow a client/server format to ensure availability, maintainability, and scalability.
+- **Outcome:** The team decided to develop both a client application and a server application. For each use case, there will be a client version and a server version. This also means that our use case diagrams need to reflect this structure. The task of creating these use case diagrams has been assigned to Daniel.
+ 
 ### Task 3: Changing the way we expresses the mapping from Functional Requirements
 - **Discussion:**
   -   The team realized that the current way of displaying the use cases was not ideal, as it involved too much text for something straightforward since each functional requirement corresponds to one use case. This made the process unnecessarily complex.
-- **Outcome:**  The team decided to create a new issue for Iteration #0 to simplify this process by creating two tables: one for the client application and another for the server application. Each table will show the functional requirement mapped to a single use case, along with the assigned priority and estimated effort for the task. The format will follow the structure used in class exercises:
+- **Outcome:**  The team decided to create a new issue which is going to be assigned to Mónica. for Iteration #0 to simplify this process by creating two tables: one for the client application and another for the server application. Each table will show the functional requirement mapped to a single use case, along with the assigned priority and estimated effort for the task. The format will follow the structure used in class exercises:
 ![image](https://github.com/user-attachments/assets/e6eec87b-2a83-4bf4-89bb-f9d9d7f37df3)
 
-## IT IS NOT ENDED YET BUT I HAVE TO GO
+### Task 4: Problems with the previous created teams and new doubts about teams following RADIT framework
+- **Discussion:**
+  - In our first meeting, we assigned working teams without considering the RADIT framework. As a result, we realized that we need to change our roles. Since we were unsure about the responsibilities of the requirements manager or if we had already addressed those tasks collectively, we initially overlooked this role in our assignments.
+
+- **Outcome:** We have decided to consult the teacher to clarify whether we need to assign a dedicated role for the requirements manager. 
+The updated roles are:
+  - **Analysts:** Carlos and Alban  
+  - **Designer:** Rodrigo and Antonio  
+  - **Programmers and Testers:** Mónica and Daniel
+
+## 3. Next Steps
+- **Tasks to be completed:**
+  - **Create tables reflecting the effort estimation for both client and server applications.**  
+  - **Create the use case diagram for both client and server:** Although this task typically falls under the designers' responsibility, Daniel will complete it, as he started working on it last week but we didn't follow the correct approach.
+  - **Make a draft of what our agenda will look like:** This will involve proposing ideas about scheduling iterations, including possible overlaps.
+  - **Project Scoping:** Clarify our doubts regarding the role of the requirements manager by consulting the teacher.
+
+## 4. Next Meeting
+- **Date:** 22/10/2024  
+- **Time:** 16:00
+
+## 5. Adjournment
+- **The meeting was adjourned at 11:05**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 19/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
