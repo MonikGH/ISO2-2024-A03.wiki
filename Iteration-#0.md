@@ -24,6 +24,7 @@
 ## Metadata users:
 * **FR15**: Access metadata and different types of assets, considering the security restrictions they may have.
 
+# Mapping functional requirements into use cases (1:1)
 Once all functinal requirements have been identified, we map them in use cases following that one functional requirement will be mapped to one use case (1:1). Since it is required to develop two systems: client and server, for each use case in the client application it will exist also in the server application.
 In addition, we will assign three different levels of priority to this use cases, taking into account that Visual Paradigm only allow us to select between high(1), medium(2) or low (3) priority.
 
