@@ -15,7 +15,7 @@
 
 ## Security managers:
 * **FR11**: Manage access permissions for different types of users (stakeholders, managers, etc.) to access resources managed by the tool.
-´
+
 ## Data quality managers:
 * **FR12**: Perform data quality measurements on data asset maps.
 * **FR13**: Perform data quality evaluations on data asset maps.
