@@ -68,3 +68,32 @@ The meeting was adjourned at 17:00.
 **Prepared by:**  
 Mónica Novillo González  
 08/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #2 - 17/10/2024
+
+[ISO's weekly meetings - Informe de asistencia 10-17-24.csv](https://github.com/user-attachments/files/17445080/ISO.s.weekly.meetings.-.Informe.de.asistencia.10-17-24.csv)
+
+
+## 1. Call to Order
+The meeting was called to order at 10:15 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Mapping Functional Requirements to Use Cases
+- **Discussion:**
+  - After the last lab session, our team decided to revisit the project statement for a more thorough review. We discussed the best approach to prioritize the use cases, focusing on starting with those that do not depend on others, enabling us to effectively manage dependencies across tasks.
+- **Outcome:**  The team collaboratively identified the functional requirements and mapped them to the use cases in a 1:1 relationship. During the meeting, we also established a prioritization system. Since Visual Paradigm allows only three priority levels {High, Medium, Low}, we assigned priorities from 1 to 3, where 1 corresponds to High and 3 to Low.
+
+## 3. Next Steps
+    - Since our team did not have enough time that day to complete all the planned tasks, we decided to schedule another meeting before our weekly session to address the remaining issues. No specific tasks were assigned during this meeting due to time constraints.
+
+## 4. Next Meeting
+- **Date:** 19/10/2024  
+- **Time:** 10:00
+
+## 5. Adjournment
+The meeting was adjourned at 11:18.
+---
+
+**Prepared by:**  
+Mónica Novillo González  
+17/10/2024
