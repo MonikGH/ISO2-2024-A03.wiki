@@ -18,21 +18,37 @@ The goal of this iteration is to establish our project agenda, estimate the proj
 * **FR6**: Assign tasks to stakeholders through a ticketing system.
 * **FR7**: Finalize projects.
 
+![Data Owner](https://github.com/user-attachments/assets/0b330428-1a72-4e3d-873b-977e89040726)
+
 ## Data stakeholders:
 * **FR8**: Propose data to the data map.
 * **FR9**: Propose metadata for identified data, being able to use data discovery functionalities in data repositories.
 * **FR10**: Request data quality reports.
 
+![Data Stakeholder](https://github.com/user-attachments/assets/ddeda3fc-f7b2-4817-b90c-5dad1ea2da58)
+
 ## Security managers:
 * **FR11**: Manage access permissions for different types of users (stakeholders, managers, etc.) to access resources managed by the tool.
+
+![Security Manager](https://github.com/user-attachments/assets/e65c093d-fbcd-4579-ab9a-6e629539ed98)
 
 ## Data quality managers:
 * **FR12**: Perform data quality measurements on data asset maps.
 * **FR13**: Perform data quality evaluations on data asset maps.
 * **FR14**: Prepare data quality reports on data asset maps for those who request it.
 
+![Data Quality Manager](https://github.com/user-attachments/assets/b9ebd239-b174-420e-a0b9-340d65fe8ba8)
+
+
 ## Metadata users:
 * **FR15**: Access metadata and different types of assets, considering the security restrictions they may have.
+
+![Metadata User](https://github.com/user-attachments/assets/00322548-89a6-4ae0-ac00-f8836eed7ba0)
+
+## Server:
+Has no functional requirements, but is also an actor of our system.
+
+![Server](https://github.com/user-attachments/assets/056fa282-640b-4fb9-8444-65112481bcc5)
 
 # Mapping functional requirements into use cases (1:1)
 Once all functinal requirements have been identified, we map them in use cases following that one functional requirement will be mapped to one use case (1:1). Since it is required to develop two systems: client and server, for each use case in the client application it will exist also in the server application.
