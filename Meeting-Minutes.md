@@ -153,3 +153,50 @@ The updated roles are:
     - Mónica Novillo González  
     - 19/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #4 - 22/10/2024
+[ISO's weekly meetings_10-22-24.csv](https://github.com/user-attachments/files/17479133/ISO.s.weekly.meetings_10-22-24.csv)
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Reviewing the results of last meeting tasks 
+- **Discussion:**
+  - The team reviewed the priorities assigned following the CRUD methodology, as well as the effort estimated for both the client application and the server application for each discipline in RADIT. After that, we reviewed the use case diagrams and the agenda's draft.
+- **Outcome:** The team has decided to change the priority of UC10 from 2 to 3 since it depends on a task of priority 2 for the Data Quality Managers. As we have made these changes, we also have to update the values on our agenda's draft, leading to our official first version of the agenda.
+
+### Task 2: Calculating how long will the project last, when will the project be finished amd how much will the project cost
+- **Discussion:**
+  - Once our agenda is created, we have to calculate all these aspects.
+- **Outcome:** 
+  - To determine the project's end date, we must sum up the estimated effort for all the tasks and consider the number of work hours available per day. 
+  - For calculating the total cost of the project, we have decided to follow the same salary rates as listed in one of our exercises done in class:
+    - Requirement Manager -> 40€/h
+    - Analyst -> 60€/h
+    - Designer -> 50€/h
+    - Programmer -> 30€/h
+    - Tester -> 20€/h
+  - We have summed up the costs of the first and last iterations to get the total project cost. These results have been published on the **iteration 0 page**.
+
+## 3. Next Steps
+- There are no assigned tasks for next week as we need to clarify some questions with our teacher about the following steps:
+  - What is the role of the requirement manager?
+  - Should we calculate the end date assuming 40 workable hours per week, or should we be realistic about the actual number of hours we can work in a week?  
+- Once our doubts are resolved in next week’s meeting, we will assign the different tasks applying the new roles established.
+
+## 4. Next Meeting
+- **Date:** 29/10/2024  
+- **Time:** 16:00
+
+## 5. Adjournment
+- **The meeting was adjourned at 18:00**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 22/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
