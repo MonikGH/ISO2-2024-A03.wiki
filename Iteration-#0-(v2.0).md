@@ -86,3 +86,7 @@ For this part, an Excel file was created with all 4 stages of UDP.
 * After the **Elaboration** part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 5 iterations (it1 - it5).
 * Then, in **Construction** phase, all the rest of functional requirements can be found. This will be the longest phase including 10 iterations (it6 - it15).
 * Finally, in the **Transition** part, final version and deployment can be found.
+
+
+![Agenda](https://github.com/user-attachments/assets/56781e95-2672-47d8-bd95-412bc98d4c60)
+
