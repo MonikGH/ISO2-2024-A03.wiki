@@ -88,5 +88,20 @@ For this part, an Excel file was created with all 4 stages of UDP.
 * Finally, in the **Transition** part, final version and deployment can be found.
 
 
-![Agenda](https://github.com/user-attachments/assets/56781e95-2672-47d8-bd95-412bc98d4c60)
+![Agenda](https://github.com/user-attachments/assets/236e54ed-7d80-475d-a389-54ccd3fb3aed)
 
+Taking into account the different cost per hour of each type of employee, Excel calculates the price of each iteration. It is also detailed how much hours are dedicated for each RADIT phase.
+
+![Price per Phase](https://github.com/user-attachments/assets/bf9b2ccf-1afd-4fb6-85fc-8eee3861b10c)
+
+Taking into account a week has 40 workable hours, number of weeks can also be computed (for 1 worker).
+
+As a summary:
+* Total Hours: 605 h
+* Total Time: 15,125 weeks
+* Total Budget: 26.640 €
+
+![image](https://github.com/user-attachments/assets/644fdb9c-8a32-4b26-89a2-70e212150ef9)
+
+
+The whole Excel file can be checked on [this file](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0Br4yLIKAcoo7vbINCZnCevw?e=5yaZ2P).
