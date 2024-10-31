@@ -200,3 +200,44 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
     - Mónica Novillo González  
     - 22/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #5 - 29/10/2024
+[ISO_weekly_meetings_-_10-29-24.csv](https://github.com/user-attachments/files/17587652/ISO_weekly_meetings_-_10-29-24.csv)
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Working Teams Deleted
+- **Discussion:**
+  - Following last week's theory sessions, we concluded that pairing team members or assigning specific roles was unnecessary for this project. This situation is also an opportunity to participate in all phases (RADIT).
+- **Outcome:** The team has agreed to transition to individual assignments instead of paired work. Consequently, each iteration in the elaboration phase has been assigned to an individual. Since Alban has not participated in recent meetings, he has not been assigned any tasks. For the construction phase, we plan to balance task distribution to ensure an equitable workload for all members.
+
+### Task 2: Create Maven Project
+- **Discussion:**
+We needed to set up the Maven project to structure our components properly.
+- **Outcome:** We created the Maven project and set up a branch for it, specifically the develop branch. Additionally, we created a diagram to outline the design of the Git branches related to the components.
+
+## 3. Next Steps
+* We need to complete the elaboration phase by November 15, requiring adjustments to our timeline and a revision of the project schedule. All changes have been updated in our Excel sheet, reflecting revised project end dates, costs, agenda, and estimated completion times.
+* We decided to create a Wiki page to include our agenda from the Excel sheet, helping to keep the Wiki more organized. Additionally, we’ll add a diagram illustrating the structure of our branches for better clarity.
+
+## 4. Errors
+* All meeting minutes were documented after each meeting, which is why the commits appear later than the actual meeting dates. We realized this approach risks missing important details, so starting from meeting 6, we will document minutes while doing them to ensure accuracy.
+* We were initially unsure how to close a milestone correctly, so all milestones were marked as closed on 31/10/2024, even though their respective issues were completed earlier.
+
+## 5. Next Meeting
+- **Date:** 5/11/2024  
+- **Time:** 16:00
+
+## 6. Adjournment
+- **The meeting was adjourned at 17:06**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 29/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
