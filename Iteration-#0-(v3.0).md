@@ -59,42 +59,45 @@ To assign Priority levels, CRUD system was used when possible: giving more impor
 
 | #Req  | UC   | Priority | Reqs | Analysis | Design | Implementation | Testing |
 |-------|------|----------|------|----------|--------|----------------|---------|
-| FR1   | UC1  | 1        | 3    | 3        | 10     | 15             | 3       |
-| FR2   | UC2  | 1        | 2    | 2        | 8      | 12             | 2       |
-| FR3   | UC3  | 2        | 2    | 2        | 5      | 8              | 1       |
-| FR4   | UC4  | 2        | 1    | 1        | 4      | 5              | 1       |
-| FR5   | UC5  | 1        | 3    | 3        | 10     | 15             | 3       |
-| FR6   | UC6  | 2        | 2    | 2        | 6      | 10             | 2       |
-| FR7   | UC7  | 3        | 2    | 1        | 5      | 8              | 1       |
-| FR8   | UC8  | 1        | 1    | 1        | 4      | 5              | 1       |
-| FR9   | UC9  | 2        | 1    | 2        | 4      | 5              | 1       |
-| FR10  | UC10 | 3        | 1    | 2        | 4      | 5              | 1       |
-| FR11  | UC11 | 1        | 1    | 3        | 8      | 12             | 2       |
-| FR12  | UC12 | 2        | 2    | 2        | 8      | 10             | 2       |
-| FR13  | UC13 | 2        | 2    | 2        | 8      | 10             | 2       |
-| FR14  | UC14 | 2        | 2    | 2        | 8      | 10             | 2       |
-| FR15  | UC15 | 3        | 1    | 2        | 5      | 8              | 1       |
+| FR1   | UC1  | 1        | 7    | 5        | 10     | 13             | 5       |
+| FR2   | UC2  | 1        | 8    | 5        | 10     | 12             | 5       |
+| FR3   | UC3  | 2        | 8    | 5        | 10     | 12             | 5       |
+| FR4   | UC4  | 2        | 6    | 5        | 10     | 12             | 5       |
+| FR5   | UC5  | 1        | 7    | 4        | 10     | 15             | 3       |
+| FR6   | UC6  | 2        | 7    | 4        | 10     | 10             | 5       |
+| FR7   | UC7  | 3        | 7    | 4        | 10     | 10             | 5       |
+| FR8   | UC8  | 1        | 8    | 6        | 10     | 15             | 5       |
+| FR9   | UC9  | 2        | 8    | 5        | 10     | 12             | 5       |
+| FR10  | UC10 | 3        | 8    | 5        | 10     | 12             | 5       |
+| FR11  | UC11 | 1        | 6    | 5        | 10     | 12             | 5       |
+| FR12  | UC12 | 2        | 6    | 5        | 10     | 12             | 5       |
+| FR13  | UC13 | 2        | 7    | 4        | 10     | 10             | 5       |
+| FR14  | UC14 | 2        | 6    | 5        | 10     | 12             | 5       |
+| FR15  | UC15 | 3        | 8    | 5        | 10     | 12             | 5       |
 
 
 ### Effort estimation for the Client application of the MDX C/S
 
 | #Req  | UC   | Priority | Reqs | Analysis | Design | Implementation | Testing |
 |-------|------|----------|------|----------|--------|----------------|---------|
-| FR1   | UC1  | 1        | 2    | 2        | 8      | 12             | 3       |
-| FR2   | UC2  | 1        | 4    | 2        | 8      | 10             | 3       |
-| FR3   | UC3  | 2        | 2    | 2        | 4      | 6              | 1       |
-| FR4   | UC4  | 2        | 1    | 1        | 4      | 5              | 1       |
-| FR5   | UC5  | 1        | 2    | 2        | 8      | 12             | 3       |
-| FR6   | UC6  | 2        | 4    | 2        | 8      | 10             | 3       |
-| FR7   | UC7  | 3        | 2    | 1        | 4      | 6              | 1       |
-| FR8   | UC8  | 1        | 1    | 1        | 4      | 5              | 1       |
-| FR9   | UC9  | 2        | 1    | 2        | 4      | 5              | 1       |
-| FR10  | UC10 | 3        | 1    | 2        | 4      | 5              | 1       |
-| FR11  | UC11 | 1        | 1    | 3        | 8      | 10             | 2       |
-| FR12  | UC12 | 2        | 2    | 2        | 6      | 8              | 2       |
-| FR13  | UC13 | 2        | 2    | 2        | 6      | 8              | 2       |
-| FR14  | UC14 | 2        | 2    | 2        | 6      | 8              | 2       |
-| FR15  | UC15 | 3        | 1    | 1        | 5      | 6              | 1       |
+| FR1   | UC1  | 1        | 7    | 5        | 12     | 10             | 5       |
+| FR2   | UC2  | 1        | 6    | 6        | 10     | 12             | 5       |
+| FR3   | UC3  | 2        | 6    | 5        | 10     | 12             | 6       |
+| FR4   | UC4  | 2        | 7    | 4        | 10     | 10             | 5       |
+| FR5   | UC5  | 1        | 6    | 5        | 10     | 12             | 6       |
+| FR6   | UC6  | 2        | 8    | 5        | 10     | 12             | 5       |
+| FR7   | UC7  | 3        | 8    | 5        | 10     | 12             | 5       |
+| FR8   | UC8  | 1        | 7    | 4        | 10     | 10             | 5       |
+| FR9   | UC9  | 2        | 8    | 5        | 10     | 6              | 8       |
+| FR10  | UC10 | 3        | 7    | 4        | 10     | 10             | 5       |
+| FR11  | UC11 | 1        | 8    | 4        | 10     | 15             | 5       |
+| FR12  | UC12 | 2        | 6    | 7        | 12     | 8              | 6       |
+| FR13  | UC13 | 2        | 6    | 5        | 10     | 12             | 6       |
+| FR14  | UC14 | 2        | 6    | 5        | 10     | 12             | 6       |
+| FR15  | UC15 | 3        | 6    | 5        | 10     | 12             | 5       |
+
+Those tables can be seen on Excel:
+![image](https://github.com/user-attachments/assets/cbefadcb-4578-4483-9fa0-c46d2eebb044)
 
 # Creating agenda
 For this part, an Excel file was created with all 4 stages of UDP.
@@ -104,20 +107,31 @@ For this part, an Excel file was created with all 4 stages of UDP.
 * Finally, in the **Transition** part, final version and deployment can be found.
 
 
-![Agenda](https://github.com/user-attachments/assets/236e54ed-7d80-475d-a389-54ccd3fb3aed)
+![Agenda](https://github.com/user-attachments/assets/6d2ca0e2-f835-4a7c-841f-00f6301b0428)
+
 
 Taking into account the different cost per hour of each type of employee, Excel calculates the price of each iteration. It is also detailed how much hours are dedicated for each RADIT phase.
 
-![Price per Phase](https://github.com/user-attachments/assets/bf9b2ccf-1afd-4fb6-85fc-8eee3861b10c)
+![Hours per phase](https://github.com/user-attachments/assets/3b8a36f8-fbee-4ce9-96f7-c03b1066d6ac)
+
 
 Taking into account a week has 40 workable hours, number of weeks can also be computed (for 1 worker).
 
 As a summary:
-* Total Hours: 605 h
-* Total Time: 15,125 weeks
-* Total Budget: 26.640 €
+* Total Hours: 1161 h
+* Total Budget: 48.820,00 €
 
-![image](https://github.com/user-attachments/assets/644fdb9c-8a32-4b26-89a2-70e212150ef9)
+![image](https://github.com/user-attachments/assets/124b5dfd-ee7d-436e-8cf0-be98c3d08f17)
+
+As a curiosity, total money earned by each person can also be consulted. (x is a new member who we do not know yet).
+
+![image](https://github.com/user-attachments/assets/507dc932-5da0-41f7-8f38-87822feeca50)
 
 
 The whole Excel file can be checked on [this file](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0Br4yLIKAcoo7vbINCZnCevw?e=5yaZ2P).
+
+# Versioning
+During this iteration, versioning was also agreed:
+* MAJOR starting from 0 for releases: There will be 3 versions (Alpha, Beta and Final Release).
+* minor starting from 0 for components: There will be as versions as components per phase.
+* patch: For minor changes on code.
