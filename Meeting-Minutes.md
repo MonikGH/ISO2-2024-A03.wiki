@@ -218,10 +218,10 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
   - Following last week's theory sessions, we concluded that pairing team members or assigning specific roles was unnecessary for this project. This situation is also an opportunity to participate in all phases (RADIT).
 - **Outcome:** The team has agreed to transition to individual assignments instead of paired work. Consequently, each iteration in the elaboration phase has been assigned to an individual. Since Alban has not participated in recent meetings, he has not been assigned any tasks. For the construction phase, we plan to balance task distribution to ensure an equitable workload for all members.
 
-### Task 2: Create Maven Project
+### Task 2: Aligning on the Use of Branches
 - **Discussion:**
-We needed to set up the Maven project to structure our components properly.
-- **Outcome:** We created the Maven project and set up a branch for it, specifically the develop branch. Additionally, we created a diagram to outline the design of the Git branches related to the components.
+
+- **Outcome:** 
 
 ## 3. Next Steps
 * We need to complete the elaboration phase by November 15, requiring adjustments to our timeline and a revision of the project schedule. All changes have been updated in our Excel sheet, reflecting revised project end dates, costs, agenda, and estimated completion times.
@@ -240,4 +240,51 @@ We needed to set up the Maven project to structure our components properly.
 - Prepared by: 
     - Mónica Novillo González  
     - 29/10/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #6 - 03/11/2024
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+[ISO's weekly meetings -11-03-24.csv](https://github.com/user-attachments/files/17610742/ISO.s.weekly.meetings.-11-03-24.csv)
+
+## 2. Agenda
+### Task 1: New Employee in Our Work Group
+- **Discussion:**
+  - Our workmate, Alban, is currently unavailable and, therefore, was not assigned any tasks in our planning. Consequently, our boss has decided to add a new member to the team. Although we do not yet have their contact information, we need to redistribute the workload as the project's alpha version starts tomorrow. Having an additional team member will allow us to complete the project earlier.
+- The Alpha version will remain as initially planned, with 5 iterations assigned to 5 employees. For the Beta version, however, we will redistribute the iterations among the team members.
+- **Outcome:** The team has successfully redistributed the iterations, allowing us to complete Iteration 0 today.
+
+### Task 2: Aligning on the Use of Branches
+- **Discussion:** 
+   - Since we will be creating a branch for each component, we have "standardized" our approach to branch naming, labels, and commit messages. This will ensure consistency and clarity in our workflow as we work collaboratively on the project.
+- **Outcome:** 
+    - **Branch Naming Standard:** Each branch will follow the naming convention "Component_N," where `N` represents the component or iteration number. 
+    This helps clearly identify the specific component or iteration the branch is dedicated to.
+    - **Commit and Label Standardization:** Each branch must contain exactly 5 commits, each labeled with a specific phase. The commit names will follow 
+    this format: "Component N 'Requirements' Phase," where the phase (e.g., Requirements, Analysis, etc.) is replaced according to the work phase, 
+    similar to the phases outlined in our Excel plan.
+    - **Labeling Convention:** Each commit will include a label titled "Phase" to indicate the stage of the work being completed. The phases will be 
+    based on the established workflow (e.g., Requirements, Analysis, Design, Implementation, Testing). This labeling provides a quick reference to the 
+    phase each commit represents, ensuring traceability across the project phases.
+
+## 3. Next Steps
+- **Today (03/11/2023):** The Inception phase (Iteration 0) has been completed after implementing adjustments due to the addition of a new team member.
+- **Tomorrow (04/11/2023):** The Elaboration phase will begin. All team members are now aligned on branch management practices, ensuring we can proceed efficiently with the established standards.
+
+## 4. Next Meeting
+- **Date:** 5/11/2024  
+- **Time:** 16:00
+
+## 5. Adjournment
+- **The meeting was adjourned at 15:10**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 03/11/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
