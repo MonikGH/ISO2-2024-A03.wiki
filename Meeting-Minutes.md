@@ -242,7 +242,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
     - 29/10/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #6 - 03/11/2024
-
+[ISO's weekly meetings -11-03-24.csv](https://github.com/user-attachments/files/17610742/ISO.s.weekly.meetings.-11-03-24.csv)
 ### Participants (5)
 - MÓNICA NOVILLO GONZÁLEZ
 - CARLOS NARANJO CALDERÓN
@@ -252,7 +252,6 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 
 ## 1. Call to Order
 The meeting was called to order at 16:00 by Mónica Novillo González.
-[ISO's weekly meetings -11-03-24.csv](https://github.com/user-attachments/files/17610742/ISO.s.weekly.meetings.-11-03-24.csv)
 
 ## 2. Agenda
 ### Task 1: New Employee in Our Work Group
