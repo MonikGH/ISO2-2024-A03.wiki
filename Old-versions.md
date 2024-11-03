@@ -1,4 +1,4 @@
-In this page of the wiki the objective is to have a record of all modifications of the project. It is important to emphasise that we are explaining **modifications,** not **additions** to the wiki.
+In this page of the wiki the objective is to have a record of all modifications of the project wiki. It is important to emphasise that we are explaining **modifications,** not **additions** to the wiki.
 
 # Iteration #0
 
@@ -23,3 +23,15 @@ After reviewing all priorities stated we agreed to change some of them and stabl
 This version can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230-(v2.0)/80dd9cbfea259ae5c71c981c6f88e54a95ecf598).
 
 ---
+
+## Version 3 → Version 4
+
+### Justification for the update
+
+A new member has been added to the project planification, so the whole workflow had to be changed:
+
+The components has been reasigned to the members of the group, removing one from three of members to be assigned to the new one. There are two members who have kept three components. These members have been selected taking into account the tasks they had in the project apart from the components themselves.
+
+We have also changed the stimated time for some components after realizing that the initial stimation we did was not really accurate.
+
+This version can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230-(v3.0)/ff8750e19230ff77e481e03b7fc05bd7deb0f18c)
