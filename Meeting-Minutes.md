@@ -310,6 +310,11 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
    - We will create a progress bar in Excel.
 - **Outcome:** 
     - This will help us monitor our progress in relation to the project’s estimated completion date, ensuring we stay on track with the timeline and meet the deadlines set for each version in the agenda.
+    - A new table was added to the [hour imputation excel](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0Br4yLIKAcoo7vbINCZnCevw?e=5yaZ2P): By means of Excel functions, it automatically sums all the hours spent on each iteration. It also shows a progress bar where the total time of iteration is the 100%:
+
+![image](https://github.com/user-attachments/assets/8ec28955-1556-4197-9b40-0b03cc9ea1f1)
+
+
 
 ### Task 3: Mónica to handling Iteration #3 for the new team member during Elaboration Phase 
 - **Discussion:** 
