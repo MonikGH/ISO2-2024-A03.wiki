@@ -257,7 +257,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 ### Task 1: New Employee in Our Work Group
 - **Discussion:**
   - Our workmate, Alban, is currently unavailable and, therefore, was not assigned any tasks in our planning. Consequently, our boss has decided to add a new member to the team. Although we do not yet have their contact information, we need to redistribute the workload as the project's alpha version starts tomorrow. Having an additional team member will allow us to complete the project earlier.
-- The Alpha version will remain as initially planned, with 5 iterations assigned to 5 employees. For the Beta version, however, we will redistribute the iterations among the team members.
+- For both, the Alpha and the Beta version, however, we will redistribute the iterations among the team members.
 - **Outcome:** The team has successfully redistributed the iterations, allowing us to complete Iteration 0 today.
 
 ### Task 2: Aligning on the Use of Branches
@@ -287,3 +287,56 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
     - Mónica Novillo González  
     - 03/11/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #7 - 05/11/2024
+[ISO's weekly meetings-11-05-24.csv](https://github.com/user-attachments/files/17635360/ISO.s.weekly.meetings-11-05-24.csv)
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Alban's Dismissal
+- **Discussion:**
+  - As discussed, our colleague Alban is not working with us. This has been communicated to our boss, who has sent an email to Alban about the decision to be made, if he want to continue with us he must start working if not he will be dismissed from our project.
+- **Outcome:** The team has decided to wait one week before removing him from the project. Considering the email was sent on Thursday, if there is no response, he will no longer be part of the team as of 07/11/2024.
+
+### Task 2: Creating a progress bar to show how the project is going to respect to the estimated end of the project 
+- **Discussion:** 
+   - We will create a progress bar in Excel.
+- **Outcome:** 
+    - This will help us monitor our progress in relation to the project’s estimated completion date, ensuring we stay on track with the timeline and meet the deadlines set for each version in the agenda.
+
+### Task 3: Mónica to handling Iteration #3 for the new team member during Elaboration Phase 
+- **Discussion:** 
+   - I have requested the contact information of our new team member from management, but since it has not yet been provided and we must start the Elaboration Phase this week, I will temporarily cover his responsibilities to prevent delays.
+- **Outcome:** 
+    - The team agreed that, as the leader, I should focus on fewer iterations overall, given my additional responsibilities. With six team members and 15 components, it’s not feasible for each member to handle an equal number of components. Therefore, I will temporarily take on iteration #3 for our new team member. However, he will be responsible for completing one of the tasks that was originally assigned to me. This approach allows us to stay on schedule while balancing the workload fairly.
+
+### Task 4: Review of how working is going
+- **Discussion:** 
+   - Questions have arisen regarding how to create certain diagrams and use some features in Visual Paradigm.
+- **Outcome:** 
+    - We addressed these questions, and a review of the progress of iterations in the Elaboration Phase was also made. As labelling is not suitable as we cannot repeat the name of labels, this approximation that we took on last meeting is not going to be followed.
+
+## 3. Next Steps
+- **12.11.2024** In our next weekly meeting, we will review the progress to see whether we are on track with the budget or under budget. If possible, we will also provide a project overview for our new team member.
+- **15.11.2024** The Elaboration Phase must be completed. 
+
+## 4. Errors
+* Assigning tasks in the Elaboration Phase to the new team member was an error, as we knew about his possible joinment to our group on Thursday, with work on the phase starting the following Monday. This approach could lead to significant delays if followed.
+* Our approach to labeling commits was also flawed, as we didn’t thoroughly research the process and assumed labels could be reused. Going forward, we must ensure we have the necessary information before making decisions. Additionally, the wiki page that explains branching in our project will be updated by next meeting. 
+
+## 5. Next Meeting
+- **Date:** 05/11/2024  
+- **Time:** 16:32
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:00**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 05/11/2024
