@@ -2,7 +2,7 @@ In this diagram we can see how our project will be branched:
 
 <img src="https://github.com/user-attachments/assets/1483f41b-cd2f-4b64-9e58-428cb3259392" alt="Branch diagram" width="600">
 
-We have a **main** branch, from which a **develop** branch is created. From the develop branch, we will create a separate branch for each component of the system version. Each component branch will contain five primary commits, one for each development phase (e.g., Requirements, Analysis, etc.). Each of these main commits will have an associated label indicating the specific phase it represents. Naturally, there may also be intermediate commits, which will remain unlabeled.
+We have a **main** branch, from which a **develop** branch is created. From the develop branch, we will create a separate branch for each component of the system version. Each component branch will contain five primary commits, one for each development phase (e.g., Requirements, Analysis, etc.) and, naturally, there may also be intermediate commits.
 
 Each commit must adhere to the timeline outlined in the project schedule.
 
@@ -14,4 +14,5 @@ For the sake of clarity and standardisation, we will set criteria for naming and
 
 * All component branches must be named `Component_N` being `N` the number of the component. For example, for the component number 4, its name would be `Component_4`.
 * The 5 main commits of each component branch must be named `Component N 'Requirements' Phase`, replacing `N` for the component number and `'Requirements'` for the appropriate phase. For example, for the Design phase in the component number 4, its name would be `Component 4 Design Phase`.
-* As mentioned before, each commit will be labeled according to the phase they belong, label which must be named `Phase`. For example, for the Testing phase its name would be `Testing`.
+
+At first we thought about labeling the main commits, indicating its phase on the label. We thought it was a good idea, but after trying it out, we realised that we couldn't repeat names, which would make them too long and add an unnecessary complication that wouldn't really benefit us, so we decided not to use them in the end.
