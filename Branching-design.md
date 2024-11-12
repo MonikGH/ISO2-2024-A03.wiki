@@ -1,13 +1,10 @@
 In this diagram we can see how our project will be branched:
 
-<img src="https://github.com/user-attachments/assets/1483f41b-cd2f-4b64-9e58-428cb3259392" alt="Branch diagram" width="600">
+<img src="https://github.com/user-attachments/assets/b39879d9-b9ab-4ae3-8125-5efe1b552773" alt="Branch diagram" width="1000">
 
-We have a **main** branch, from which a **develop** branch is created. From the develop branch, we will create a separate branch for each component of the system version. Each component branch will contain five primary commits, one for each development phase (e.g., Requirements, Analysis, etc.) and, naturally, there may also be intermediate commits.
+We have a **main** branch, from which two more branches will emerge, one for the **client** system and another one for **server** system. In these two branches, the different components will be developed in an independent branch. In these branches is where all commits related to each component will be done.
 
-Each commit must adhere to the timeline outlined in the project schedule.
-
-At the end of each version (alpha and beta), all component branches will be merged back into the develop branch and just after this to the main branch, signifying that the version is fully functional, having completed all stages of development.
-
+For each component, we will have 5 main commits corresponding to the development phases (e.g., Requirements, Analysis, etc.). Between these, there could be intermediate commits for patches or minor changes of course. In the diagram each "bubble" represents a primary commit. **Each commit must adhere to the timeline outlined in the project schedule.**
 # Standarisation
 
 For the sake of clarity and standardisation, we will set criteria for naming and publishing commits:
