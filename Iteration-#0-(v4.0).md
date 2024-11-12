@@ -18,35 +18,28 @@ The goal of this iteration is to establish our project agenda, estimate the proj
 * **FR6**: Assign tasks to stakeholders through a ticketing system.
 * **FR7**: Finalize projects.
 
-![Data Owner](https://github.com/user-attachments/assets/0b330428-1a72-4e3d-873b-977e89040726)
-
 ## Data stakeholders:
 * **FR8**: Propose data to the data map.
 * **FR9**: Propose metadata for identified data, being able to use data discovery functionalities in data repositories.
 * **FR10**: Request data quality reports.
 
-![Data Stakeholder](https://github.com/user-attachments/assets/ddeda3fc-f7b2-4817-b90c-5dad1ea2da58)
-
 ## Security managers:
 * **FR11**: Manage access permissions for different types of users (stakeholders, managers, etc.) to access resources managed by the tool.
-
-![Security Manager](https://github.com/user-attachments/assets/e65c093d-fbcd-4579-ab9a-6e629539ed98)
 
 ## Data quality managers:
 * **FR12**: Perform data quality measurements on data asset maps.
 * **FR13**: Perform data quality evaluations on data asset maps.
 * **FR14**: Prepare data quality reports on data asset maps for those who request it.
 
-![Data Quality Manager](https://github.com/user-attachments/assets/b9ebd239-b174-420e-a0b9-340d65fe8ba8)
-
-
 ## Metadata users:
 * **FR15**: Access metadata and different types of assets, considering the security restrictions they may have.
 
-![Metadata User](https://github.com/user-attachments/assets/00322548-89a6-4ae0-ac00-f8836eed7ba0)
+## Summary:
+There is only one client system. Then, depending on the permissions the user has, it will have access to some functionalities or not.
+![Client](https://github.com/user-attachments/assets/7f97d9c6-cc1c-4122-b65a-d6aed6926084)
 
 ## Server:
-Has no functional requirements, but is also an actor of our system.
+Has no functional requirements, but is also an actor of our system. It will be receive Ice method invocations, process it and send the answer back.
 
 ![Server](https://github.com/user-attachments/assets/056fa282-640b-4fb9-8444-65112481bcc5)
 
@@ -102,13 +95,13 @@ Those tables can be seen on Excel:
 # Creating agenda
 For this part, an Excel file was created with all 4 stages of UDP.
 * The first part, **Inception**, was named as it0, which is done in this Wiki Page.
-* After the **Elaboration** part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 5 iterations (it1 - it5).
-* Then, in **Construction** phase, all the rest of functional requirements can be found. This will be the longest phase including 10 iterations (it6 - it15).
+* After the **Elaboration** part, the objective is having the System Architecture. In our problem, this is having all Use Cases with Priority 1. This will last 5 iterations (it1 - it5).
+* Then, in **Construction** phase, all the rest of use cases can be found. This will be the longest phase including 10 iterations (it6 - it15).
 * Finally, in the **Transition** part, final version and deployment can be found.
 
+During each iteration, one use case will be done: including both server and client side. Those will be done by the same person to increase the communication protocol design.
 
-![Agenda](https://github.com/user-attachments/assets/6d2ca0e2-f835-4a7c-841f-00f6301b0428)
-
+![Agenda](https://github.com/user-attachments/assets/bfc525ae-61fd-4711-92e9-ff8d254e10cf)
 
 Taking into account the different cost per hour of each type of employee, Excel calculates the price of each iteration. It is also detailed how much hours are dedicated for each RADIT phase.
 
@@ -123,15 +116,15 @@ As a summary:
 
 ![image](https://github.com/user-attachments/assets/124b5dfd-ee7d-436e-8cf0-be98c3d08f17)
 
-As a curiosity, total money earned by each person can also be consulted. (x is a new member who we do not know yet).
+As a curiosity, total money earned by each person can also be consulted.
 
-![image](https://github.com/user-attachments/assets/507dc932-5da0-41f7-8f38-87822feeca50)
-
+![image](https://github.com/user-attachments/assets/49f9bb2a-ccbf-4862-a2b2-61d77f6987c8)
 
 The whole Excel file can be checked on [this file](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0Br4yLIKAcoo7vbINCZnCevw?e=5yaZ2P).
 
 # Versioning
-During this iteration, versioning was also agreed:
-* MAJOR starting from 0 for releases: There will be 3 versions (Alpha, Beta and Final Release).
-* minor starting from 0 for components: There will be as versions as components per phase.
+During this iteration, versioning for each Component was also agreed:
+* MAJOR starting from 0: Will not be incremented.
+* minor starting from 0: Will not be incremented.
 * patch: For minor changes on code.
+Then, the configuration of all components will make 3 versions: One at the end of each UDP stage (not inception).
