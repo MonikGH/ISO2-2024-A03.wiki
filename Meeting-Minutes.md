@@ -338,11 +338,88 @@ It can be seen that it6 has a 0% because it has not started yet.
 * Our approach to labeling commits was also flawed, as we didn’t thoroughly research the process and assumed labels could be reused. Going forward, we must ensure we have the necessary information before making decisions. Additionally, the wiki page that explains branching in our project will be updated by next meeting. 
 
 ## 5. Next Meeting
-- **Date:** 05/11/2024  
-- **Time:** 16:32
+- **Date:** 12/11/2024  
+- **Time:** 16:00
 
 ## 6. Adjournment
 - **The meeting was adjourned at 16:00**.
 - Prepared by: 
     - Mónica Novillo González  
     - 05/11/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #8 - 12/11/2024
+
+### Participants (6)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+- DIEGO GARCÍA ÁLVAREZ 
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: New version of iteration 0
+- **Discussion:**
+  - We clarified that we had an incorrect understanding of versioning. Therefore, the versioning topic in Iteration 0 needs to be revised.
+  - To better distribute the workload, we reassigned an iteration previously assigned to Carlos to Rodrigo.
+  - We made errors regarding the number of applications we are expected to deliver.
+- **Outcome:** 
+  - For versioning, we will maintain version 0 for major and minor changes and start with version 1 for patches, as our changes will only address detected errors, without aiming for a final version.
+  - A new agenda will be created with an updated workload distribution for both Rodrigo and Carlos.
+  - In the updated agenda, we will specify who is responsible for each component, and the pages dedicated to each iteration will outline tasks for each team member, with work on these beginning at the end of the week.
+  - Previously, we incorrectly associated one functional requirement with one component. Now, we are aligning each use case with the client and server application use cases as a component.
+  - Since we aim to deliver two applications in our system, we need to update our sketch in the Iteration 0 section.
+* All changes in it0 will be made by Daniel.
+* Design for iterations page will be made by Mónica.
+
+### Task 2: New branching design model
+- **Discussion:** 
+   - We initially did not take into account the need to create two separate branches for the client and server applications. This critical oversight led us to incorrectly handle branching throughout the elaboration phase and required changes to the branching design page on our wiki.
+- **Outcome:** 
+    - Thankfully, we are here to learn from our mistakes. Recognizing this error, we have decided to complete our components as is, as it would be more complex to track our work if we were to split iterations across different branches at this stage. The elaboration phase concludes this coming Friday, and we will adopt this new branching approach for the construction phase.
+* Carlos will update the branching design accordingly.
+
+### Task 3: Maven
+- **Discussion:** 
+   - We currently lack a clear understanding of how to manage our Maven project, which is essential for the implementation phase we are working on.
+- **Outcome:** 
+    - We will research extensively to ensure we handle it correctly.
+* Antonio will gather and share this information with the team by Thursday, as it is crucial for our progress.
+
+### Task 4: Review of how working is going
+- **Discussion:** 
+   - I have been working more hours than expected on the design phase for Component #3. As of now, we are over budget and slightly behind schedule due to this situation. This occurred because I miscalculated the time required to complete the task.
+- **Outcome:** 
+    - To address the delay and budget issues, I will need to work more quickly during the implementation phase for Component #3.
+This is the progress until now of the iteration's development. We have to consider that are people who have worked this morning and others who had worked during the afternoon, this last situation is not appearing on our graph:
+![imagen](https://github.com/user-attachments/assets/e642908a-f8e3-417b-9905-021c72c2437a)
+
+
+## 3. Next Steps
+- **14.11.2024** Information gathered by Antonio must be shared with the team.
+- **15.11.2024** The Elaboration Phase must be completed. 
+- **18.11.2024** New Branching Model must be established to begin Construction Phase correctly.
+                 All identified errors must be corrected by this date.
+                 Additionally, iteration pages on the wiki must be completed for all iterations corresponding to the Elaboration Phase.
+
+## 4. Errors
+In our last lab session on 08/11/2023, the team expressed concerns about the correct approach to some of the tasks we've been handling recently. I decided to schedule a meeting with the teacher on 10/11/2023 to review our work. Through this meeting, we realized that we had made several mistakes. These issues are related to agenda topics, which we had been discussing and attempting to resolve. Here is a summary of all the issues that were identified. The full explanation and proposed solutions are documented in the agenda's tasks:
+
+- Misunderstanding of versioning ->  Adjust versioning in Iteration 0 to start with version 0 for major and minor changes and version 1 for patches; Daniel will make these updates.
+- Imbalanced workload distribution -> Reassign an iteration from Carlos to Rodrigo and update the agenda with revised workload distribution; Daniel will handle changes in Iteration 0, and Mónica will update the design for iterations page.
+- Incorrect assumption about the number of applications -> Revise sketches in Iteration 0 to reflect two applications (client and server); Daniel will make these updates.
+- Incorrect branching model -> Implement separate branches for the client and server applications for the construction phase; Carlos will update the branching design accordingly.
+- Miscalculation of time needed for the design phase of Component #3, resulting in overtime and budget overrun -> Increase work speed during the implementation phase to compensate for delays and stay on track; Mónica will handle this adjustment.
+
+## 5. Next Meeting
+- **Date:** 19/11/2024  
+- **Time:** 16:00
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:40**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 12/11/2024
