@@ -36,7 +36,7 @@ The goal of this iteration is to establish our project agenda, estimate the proj
 
 ## Summary:
 There is only one client system. Then, depending on the permissions the user has, it will have access to some functionalities or not.
-![Client](https://github.com/user-attachments/assets/7f97d9c6-cc1c-4122-b65a-d6aed6926084)
+![Client](https://github.com/user-attachments/assets/d6434b6e-cc76-4bdd-ace4-49175be939ae)
 
 ## Server:
 Has no functional requirements, but is also an actor of our system. It will be receive Ice method invocations, process it and send the answer back.
