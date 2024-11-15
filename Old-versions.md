@@ -12,6 +12,12 @@ After one of the lab sessions and a tutorial with the teacher, we came to the co
 
 Version 1 can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/716ef6697ef76f5f1468e4cb614cf07b49a69bd5).
 
+## Version 2 → Version 3
+
+After having the testing theory class, now we know that the testing process is an individual development and must be implemented like that. Now we have independent branches for unitary tests and for integration tests. This is all explained in the Version 3 of the branching page.
+
+Version 2 can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/a2009d2dd5cd8dee91f7e5fac1fcea54cb943528).
+
 # Iteration #0
 
 ## Version 1 → Version 2
