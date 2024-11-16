@@ -415,11 +415,81 @@ In our last lab session on 08/11/2023, the team expressed concerns about the cor
 - Miscalculation of time needed for the design phase of Component #3, resulting in overtime and budget overrun -> Increase work speed during the implementation phase to compensate for delays and stay on track; Mónica will handle this adjustment.
 
 ## 5. Next Meeting
+- **Date:** 15/11/2024  
+- **Time:** 15:30
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:40**.
+- Prepared by: 
+    - Mónica Novillo González  
+    - 12/11/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #9 END OF ELABORATION PHASE - 15/11/2024
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 15:30 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Testing phase
+- **Discussion:**
+  - As there where some doubts about how to do the testing phase, we followed some tutorials available on both Campus Virtual and the internet.
+- **Outcome:** 
+  - Following the tutorials, we were able to complete the testing phase successfully by adding test cases with JUnit (which is added on POM).
+  - Finally, we were able to commit the changes to the repository and push them.
+
+### Task 2: Troubles with merging
+- **Discussion:**
+   - After Implementation phase, we had all our source code in our branch.
+   - Then, we tried to merge all the branches into the develop branch, but there were several conflicts; we also remembered that each Component had to be included as a `.jar` dependency.
+- **Outcome:** 
+   - To solve this, as there was all the code included on the commits, we decided to split the branchs from Designing phase. These new branches were called `Component_X_fix`; at this point, Maven project's skeleton was available.
+   - After researching how dependencies work on Maven, we learn that, including our components as `JUnit` was not an option because this library can be found remotely. Then, we had to include the `.jar` files on the `lib` and relative paths on the `pom.xml` file.
+   - To generate the `.jar` files, we created the archetype with `mvn archetype:create-from-project` and then `mvn install` on the `target/generated-sources/archetype` directory.
+   - At this point, each new branch has its `.vpp` (from previous commits), and Maven's skeleton. Then, we included `lib/Component_X-archetype-0.0.1.jar` and the correspondence dependency with the relative path on the `pom.xml` file.
+   - Finally, we were able to merge all the branches into the develop branch solving only conflicts on the `pom.xml` file.
+   - There was an extra commit to fix 2 problems (1 wrong place for a `.jar` file and a wrong version).
+   > After spending 4 hours on this problem, we really learned a lot about Maven and how to manage dependencies.
+
+### Task 3: Visual Paradigm file
+- **Discussion:** 
+   - Each component has its `.vpp` file, but we have to merge them into 2 files: one for each system (client and server).
+- **Outcome:** 
+   - This task will be done by Antonio and Rodrigo, who will merge all the `.vpp` files into 2 files, one for each system. This will be done by the end of the week.
+   > This task is not critical for the project, so, although we will try to do it as soon as possible, it may not be done today 15/11/2024.
+
+### Task 4: Wrong budget
+- **Discussion:** 
+   - After talking with teacher, we realised that we did not include hours for meetings.
+- **Outcome:**
+   - As we are already keeping track of all the hours we spend on the project, we will include them on the final budget.
+
+## 3. Next Steps
+- **18.11.2024** Construction phase begins. 
+                 Some files like the unified `.vpp` for client and another for server application must be uploaded.
+                 New branches must be created.
+                 Iteration pages on wiki must be completed for the Elaboration phase.
+
+## 4. Errors
+* After not doing the correct Maven Archetypes, we spend a lot of time converting them into `.jar` files.
+* This meeting minute shoud have been uploaded yesterday but we end so late with all the things we had to do.
+Ideally, the pages for elaboration phase must be by the end date of the elaboration phase, but we will work on them before the date of start of inception phase.
+* Also, the unified `.vpp` for client and server should have be ended yesterday. But this was something difficult, as this was part to correct a past error. As it was informed we have no way to have a common `.vpp` so each member of the team has developed their components on its owns local `.vpp`. Now we have to make 1 with all components. In the same way, we have both client and server in the same `.vpp` and as they are different applications they cannot be in the same component. So this has to be changed as well. As soon as possible this things will be availables in our page.
+* Our estimated budget was wrong because of not taking into account the hours spent in our meetings. This is amount of money will be appearing on the final budget.
+* We implemented all our source code on our corresponding branches inside the `src/main/java` directory, but this was wrong, as we had to include only the `.jar` library. For following phases, we will create our maven project locally, then generate the `.jar` library and include it on the `lib` directory. 
+
+## 5. Next Meeting
 - **Date:** 19/11/2024  
 - **Time:** 16:00
 
 ## 6. Adjournment
-- **The meeting was adjourned at 16:40**.
+- **The meeting was adjourned at 20:00**.
 - Prepared by: 
     - Mónica Novillo González  
     - 12/11/2024
