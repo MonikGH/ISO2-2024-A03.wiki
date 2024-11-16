@@ -483,6 +483,7 @@ Ideally, the pages for elaboration phase must be by the end date of the elaborat
 * Also, the unified `.vpp` for client and server should have be ended yesterday. But this was something difficult, as this was part to correct a past error. As it was informed we have no way to have a common `.vpp` so each member of the team has developed their components on its owns local `.vpp`. Now we have to make 1 with all components. In the same way, we have both client and server in the same `.vpp` and as they are different applications they cannot be in the same component. So this has to be changed as well. As soon as possible this things will be availables in our page.
 * Our estimated budget was wrong because of not taking into account the hours spent in our meetings. This is amount of money will be appearing on the final budget.
 * We implemented all our source code on our corresponding branches inside the `src/main/java` directory, but this was wrong, as we had to include only the `.jar` library. For following phases, we will create our maven project locally, then generate the `.jar` library and include it on the `lib` directory. 
+* Today (16/11/2023) we have closed all the issues and the Elaboration phase's Milestone. Also we have realized that we forgot to close the Inception phase's Milestone on its date (3/11/2024) as it was reflected on **Meeting Minute #6 - 03/11/2024**. We must take more attention on this things, since as we have loads of things on mind it is difficult to remember we will make reminders to do those things.
 
 ## 5. Next Meeting
 - **Date:** 19/11/2024  
@@ -491,5 +492,5 @@ Ideally, the pages for elaboration phase must be by the end date of the elaborat
 ## 6. Adjournment
 - **The meeting was adjourned at 20:00**.
 - Prepared by: 
-    - Mónica Novillo González  
-    - 12/11/2024
+    - Daniel Sánchez Castro & Mónica Novillo González
+    - 16/11/2024
