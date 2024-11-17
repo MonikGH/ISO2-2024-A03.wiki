@@ -1,4 +1,4 @@
-## What has been done in Iteration 5? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-CARLOS%20NARANJO-pink)
+## What has been done in Iteration 5? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-CARLOS%20NARANJO-orange)
 The **Functional Requirement 11** has been mapped to **Use Case 11**, defined at [Iteration #0 FR11](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#security-managers). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
 Since this iteration is part of **Elaboration Phase**, it means it is being developed one of the most critical use cases. In this case, we are managing the permissions the different users have in the system.
