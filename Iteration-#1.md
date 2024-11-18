@@ -13,7 +13,9 @@ Since this iteration is part of **Elaboration Phase**, it means it is being deve
 
 > ⚠️**Note 1:** Initially, we did not create two different `.vpp` files for the client and server applications, which was incorrect since they are separate applications. By the end of the **Elaboration Phase**, these files were divided as we realized about our error.
 
-> ⚠️**Note 2:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+> ⚠️**Note 2:** On the screenshots found on each iteration from **Elaboration Phase**, it can be seen different names for each system on client side. This is wrong, as they must be the same as they all belong to a single system.
+  
+> ⚠️**Note 3:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
 ## Requirements
 ![Hours on Requirements](https://github.com/user-attachments/assets/784aaaab-41b7-4bb5-acf4-b0e2135ac194)
