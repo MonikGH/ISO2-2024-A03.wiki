@@ -3,6 +3,7 @@ In this page of the wiki the objective is to have a record of all modifications 
 # Branching design
 
 ## Version 1 → Version 2
+### Justification for the update
 
 After one of the lab sessions and a tutorial with the teacher, we came to the conclusion that several aspects of the project were not correctly oriented. We have set up two closed systems, which will simplify things, and this directly affects branching:
 
@@ -13,10 +14,18 @@ After one of the lab sessions and a tutorial with the teacher, we came to the co
 Version 1 can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/716ef6697ef76f5f1468e4cb614cf07b49a69bd5).
 
 ## Version 2 → Version 3
+### Justification for the update
 
 After having the testing theory class, now we know that the testing process is an individual development and must be implemented like that. Now we have independent branches for unitary tests and for integration tests. This is all explained in the Version 3 of the branching page.
 
 Version 2 can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/a2009d2dd5cd8dee91f7e5fac1fcea54cb943528).
+
+## Version 3 → Version 4
+### Justification for the update
+
+We realized that the diagram and the standarisation of the testing phase was not correct, we were not taking in count the system the component belongs when creating its branch and as we are not making intermediate commits for testing phases, the number of the test in the commit name has been removed. Furthermore, the explanation of the testing part was not complete, we did not mention what should happen with the intermediate commits of the testing branches. All of this has been fixed now.
+
+Version 3 can be found [here](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/1ec4fb7d71bd733e89ee27d07b433609147e1f3d).
 
 # Iteration #0
 
