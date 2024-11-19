@@ -32,7 +32,7 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Client Application:
 
       
-      ![image](https://github.com/user-attachments/assets/115df117-cf25-46b4-b05b-d2b9e6bddea0)
+      ![image](https://github.com/user-attachments/assets/dc702b9f-75cb-4e63-b899-07327ac7f9df)
 
 
     - Server Application:
