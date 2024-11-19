@@ -395,7 +395,8 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **Outcome:** 
     - To address the delay and budget issues, I will need to work more quickly during the implementation phase for Component #3.
 This is the progress until now of the iteration's development. We have to consider that are people who have worked this morning and others who had worked during the afternoon, this last situation is not appearing on our graph:
-![imagen](https://github.com/user-attachments/assets/e642908a-f8e3-417b-9905-021c72c2437a)
+  
+  ![imagen](https://github.com/user-attachments/assets/e642908a-f8e3-417b-9905-021c72c2437a)
 
 
 ## 3. Next Steps
@@ -487,10 +488,71 @@ Ideally, the pages for elaboration phase must be by the end date of the elaborat
 
 ## 5. Next Meeting
 - **Date:** 19/11/2024  
-- **Time:** 16:00
+- **Time:** 16:30
 
 ## 6. Adjournment
 - **The meeting was adjourned at 20:00**.
 - Prepared by: 
     - Daniel Sánchez Castro & Mónica Novillo González
+    - 16/11/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #10 - 19/11/2024
+
+### Participants (6)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+- DIEGO GARCÍA ÁLVAREZ
+
+## 1. Call to Order
+The meeting was called to order at 15:30 by Mónica Novillo González.
+
+## 2. Agenda
+### Task 1: Mistake in the development of previous Requirements Phase
+- **Discussion:**
+  - Upon completing the Elaboration Phase, we gained a better understanding of the project. During the Requirements Phase, it became evident that we had mistakenly conducted the same Textual Analysis for both the client and server. This is incorrect, as the Use Case Diagram identifies the "System Client" actor specifically for the server.
+- **Outcome:** 
+  - Team members who have already committed work related to the Requirements Phase will update their contributions to address this issue. Since the adjustment is minor, they will include the changes in the next commit, versioned as v0.0.2.
+  - To document this oversight, a note will be created and added to the pages detailing the elaboration iterations, demonstrating that the team has acknowledged and addressed the mistake.
+
+### Task 2: Updating Iteration's Wiki Page when commiting
+- **Discussion:**
+   - During the Elaboration Phase, the team didn't update the wiki page alongside the commits. It has been recognized that updating the wiki concurrently with commits is more logical.
+- **Outcome:** 
+   - Moving forward, the wiki page will be updated simultaneously with each commit to ensure consistency and better documentation.
+
+### Task 3: Visual Paradigm is not Concurrent
+- **Discussion:** 
+   - Each team member will make changes on local `.vpp` files, as Visual Paradigm does not support simultaneous editing of the same `.vpp` file. This limitation requires a clear process for consolidating work.
+- **Outcome:** 
+   - A common `.vpp` file will be created to consolidate all final diagrams.
+   - Team members will paste their finalized diagrams into this file.
+   - The consolidated `.vpp` file will be added to the corresponding branches to ensure consistency and a single source of truth for all diagrams.
+
+### Task 4: Review of how working is going
+- **Discussion:** 
+   - Review of to see if we are under or over budget and how we are going to respect to agenda.
+- **Outcome:** 
+    - We ended our **Elaboration Phase** on time, even our mistakes has been solved before the start of Construction phase as planned.
+    - This is our current situtation: 
+  
+  ![image](https://github.com/user-attachments/assets/eef1354b-53be-4438-86be-97544b480576)
+
+## 3. Next Steps
+- **18.11.2024** Construction phase must be ended by 13/12/2024.
+
+## 4. Errors
+* The same Textual Analysis was conducted for both the client and the server, which was incorrect as the "System Client" actor is specific to the server.
+* Wiki pages were not updated concurrently with commits during the Elaboration Phase, leading to inconsistency in documentation.
+
+## 5. Next Meeting
+- **Date:** 26/11/2024  
+- **Time:** 16:00
+
+## 6. Adjournment
+- **The meeting was adjourned at 17:09**.
+- Prepared by: 
+    - Mónica Novillo González
     - 16/11/2024
