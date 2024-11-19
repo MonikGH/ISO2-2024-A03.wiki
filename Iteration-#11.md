@@ -1,0 +1,44 @@
+## What has been done in Iteration 11? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-CARLOS%20NARANJO-orange)
+
+The **Functional Requirement 14** has been mapped to **Use Case 14**, defined at [Iteration #0 FR14](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-quality-managers). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
+
+This iteration is part of **Construction Phase**.
+
+## Index
+
+1. [Requirements](#requirements)
+2. [Analysis](#analysis)
+3. [Design](#design)
+4. [Implementation](#implementation)
+5. [Testing](#testing)
+
+> ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+
+## Requirements
+
+![image](https://github.com/user-attachments/assets/129b2e68-ae9e-4077-b3a7-17997ffefb29)
+
+This phase includes the development of the following tasks on our `.vpp`:
+
+* **Textual Analysis** of the Use Case.
+  - Client Application:
+  ![image](https://github.com/user-attachments/assets/e5a5e7fa-28bc-43bf-8058-d99d02b7bbc9)
+  - Server Application:
+  ![image](https://github.com/user-attachments/assets/8328d579-b354-4970-8ae4-e182b4cc6650)
+
+* **Use Case Diagram**
+
+  - Client Application:
+
+    ![UCD_CLIENT](https://github.com/user-attachments/assets/21e37999-eaac-45f3-9eab-8909181a0833)
+  - Server Application:
+
+    ![WikiIt11Page](https://github.com/user-attachments/assets/729bd7d1-2243-4bd8-9f32-22408ffac50b)
+* **Basic Workflow**:
+
+  - Client Application:
+
+    ![image](https://github.com/user-attachments/assets/7a03c603-c56e-408c-b4fc-f99dd8b7e63b)
+  - Server Application:
+
+    ![image](https://github.com/user-attachments/assets/8255dcae-768c-4240-a1e3-984d6de505e1)
