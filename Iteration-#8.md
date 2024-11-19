@@ -1,4 +1,4 @@
-## What has been done in Iteration 8? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-CARLOS%20NARANJO-orange)
+## What has been done in Iteration 8? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-RODRIGO%20PALOMARES-red)
 
 The **Functional Requirement 6** has been mapped to **Use Case 6**, defined at [Iteration #0 FR6](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-owners). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
