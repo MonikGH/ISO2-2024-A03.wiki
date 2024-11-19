@@ -1,0 +1,44 @@
+## What has been done in Iteration 8? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-CARLOS%20NARANJO-orange)
+
+The **Functional Requirement 6** has been mapped to **Use Case 6**, defined at [Iteration #0 FR6](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-owners). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
+
+This iteration is part of **Construction Phase**.
+
+## Index
+
+1. [Requirements](#requirements)
+2. [Analysis](#analysis)
+3. [Design](#design)
+4. [Implementation](#implementation)
+5. [Testing](#testing)
+
+> ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+
+## Requirements
+
+![image](https://github.com/user-attachments/assets/ba807ec9-d898-4898-8633-d3618f451476)
+
+This phase includes the development of the following tasks on our `.vpp`:
+
+* **Textual Analysis** of the Use Case.
+  - Client Application:
+  ![image](https://github.com/user-attachments/assets/5f227fea-4678-46c9-9c66-35924202ddee)
+  - Server Application:
+  ![image](https://github.com/user-attachments/assets/2d91f6bf-3e49-4c41-a302-d6d55847ed01)
+
+* **Use Case Diagram**
+
+  - Client Application:
+
+    ![image](https://github.com/user-attachments/assets/721e5f1d-bb1b-4d68-ab35-7976c8695736)
+  - Server Application:
+
+    ![image](https://github.com/user-attachments/assets/38da82b9-2e8e-4e06-994a-8bd0f5a50996)
+* **Basic Workflow**:
+
+  - Client Application:
+
+    ![image](https://github.com/user-attachments/assets/95098345-65a6-41f1-a5ac-ac281581f06f)
+  - Server Application:
+
+    ![image](https://github.com/user-attachments/assets/c9051a36-ca75-4393-96df-493bb134f65d)
