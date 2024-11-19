@@ -14,12 +14,15 @@ Since this iteration is part of **Elaboration Phase**, the use case developed is
 
 > ⚠️**Note 2:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
+> ⚠️**Note 3:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+
 ## Requirements
 ![image](https://github.com/user-attachments/assets/16afb310-170f-4811-8d5f-149ec9b0c05c)
 
 This phase includes the development of the following tasks on our `.vpp`: 
 * **Textual Analysis** of the Use Case. This will be exactly the same for client and server application:
 ![image](https://github.com/user-attachments/assets/cbed5620-780a-4708-9d7c-3ebe35d67567)
+> ⚠️**Note 4:** The same Textual Analysis was conducted for both the client and the server, which was incorrect as the "System Client" actor is specific to the server.
 * **Use Case Diagram**
     - Client Application:
       
