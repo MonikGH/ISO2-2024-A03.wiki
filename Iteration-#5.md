@@ -25,6 +25,7 @@ Since this iteration is part of **Elaboration Phase**, it means it is being deve
 This phase includes the development of the following tasks on our `.vpp`: 
 * **Textual Analysis** of the Use Case. This will be exactly the same for client and server application:
 ![image](https://github.com/user-attachments/assets/4675e1e4-9975-4276-b248-5d86ee1141b0)
+> ⚠️**Note 4:** The same Textual Analysis was conducted for both the client and the server, which was incorrect as the "System Client" actor is specific to the server.
 * **Use Case Diagram**
     - Client Application:
       
