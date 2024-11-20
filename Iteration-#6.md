@@ -43,9 +43,41 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Client Application:
 
       
-      ![image](https://github.com/user-attachments/assets/7bf78b01-869c-4276-a54a-dd79351633b7)
+      ![image](https://github.com/user-attachments/assets/80506381-dec7-43bf-9ff2-c5eec743b5d7)
 
 
     - Server Application:
          
       ![image](https://github.com/user-attachments/assets/db6cc9bc-e7d7-4de7-984e-183342eda339)
+
+      > ⚠️**Note 2:** When doing Analysis Phase I have realized it makes more sense that all actions about data are done togheter and before those ones 
+      related to proposals. In that way, I have changed the Server Application Basic Workflow to the following one, leading me to v0.0.2: 
+      ![image](https://github.com/user-attachments/assets/fd15643f-8622-4ac9-8911-2bc50dcdc8ef)
+
+
+## Analysis
+![image](https://github.com/user-attachments/assets/2bace231-d68a-4a49-a883-645557a78c2e)
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Class Diagram**: 
+    - Client Application:
+
+      
+      ![image](https://github.com/user-attachments/assets/3d091f07-0afe-46ae-a150-dae8ac95a7e9)
+
+
+    - Server Application:
+         
+      ![image](https://github.com/user-attachments/assets/4474f624-07b6-4b6a-9fc0-6246bef1f530) 
+
+* **Dynamic View's** Communication Diagram:  
+    - Client Application:
+
+      
+      ![image](https://github.com/user-attachments/assets/5468c8e2-94f0-4841-bbf0-99304bd38c99)
+
+
+    - Server Application:
+       
+  
+      ![image](https://github.com/user-attachments/assets/9b05890e-f1bf-4aaf-b2c6-34a243af3692) 
