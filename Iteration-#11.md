@@ -16,7 +16,7 @@ This iteration is part of **Construction Phase**.
 
 ## Requirements
 
-![image](https://github.com/user-attachments/assets/129b2e68-ae9e-4077-b3a7-17997ffefb29)
+![image](https://github.com/user-attachments/assets/b71f010c-beb2-4485-8691-695c4f124dfe)
 
 This phase includes the development of the following tasks on our `.vpp`:
 
@@ -42,3 +42,30 @@ This phase includes the development of the following tasks on our `.vpp`:
   - Server Application:
 
     ![image](https://github.com/user-attachments/assets/8255dcae-768c-4240-a1e3-984d6de505e1)
+
+## Analysis
+![image](https://github.com/user-attachments/assets/db93a2be-7d29-45be-9f10-0a86dcd61f16)
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Class Diagram**: 
+    - Client Application:
+
+      
+      ![AnalysisStaticClient](https://github.com/user-attachments/assets/7b857cf0-01c4-4894-94a8-d1b76f7b591a)
+
+
+    - Server Application:
+         
+      ![AnalysisStaticServer](https://github.com/user-attachments/assets/d1b38652-b613-44e7-8976-051c2b5702f2) 
+
+* **Dynamic View's** Communication Diagram:  
+    - Client Application:
+
+      
+      ![AnalysisDynamicClient](https://github.com/user-attachments/assets/6d98eba3-f403-4e7a-ab75-e1902f810a36)
+
+
+    - Server Application:
+       
+  
+      ![AnalysisDynamicServer](https://github.com/user-attachments/assets/aaab65ce-93f5-4e4b-bfd1-3453b23af617) 
