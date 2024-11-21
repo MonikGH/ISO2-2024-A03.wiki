@@ -17,4 +17,8 @@ This phase includes the development of the following tasks on out `.vpp`:
 * **Textual Analysis** of the Use Case.
     - Client Application: 
 
+      ![image](https://github.com/user-attachments/assets/24987355-2718-4c4c-85fe-b1ddf7a5d289)
 
+    - Server Application:
+
+      
