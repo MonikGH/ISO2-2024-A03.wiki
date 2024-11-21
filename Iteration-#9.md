@@ -44,3 +44,25 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Server Application:
          
       ![Server Flow of Events](https://github.com/user-attachments/assets/e18f1b9a-d3a8-4cb9-9883-d0395746884a)
+
+## Analysis
+![Hours on analysis](https://github.com/user-attachments/assets/655a50b7-7d78-408f-80e5-bc08bb554354)
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Class Diagram**: 
+    - Client Application:
+       
+       ![Analysis Model Static](https://github.com/user-attachments/assets/b081f13a-98d0-4cb0-af06-437fe9e1f21a)
+
+    - Server Application:
+
+      ![Analysis Model Static](https://github.com/user-attachments/assets/aecd9c45-685c-4c1a-b8a1-aa48c5dfe8e3)
+
+* **Dynamic View's** Communication Diagram:  
+    - Client Application:
+
+      ![Analysis Model Dynamic](https://github.com/user-attachments/assets/43dfd7bc-18a0-4fee-8b65-019eb6190582)
+
+    - Server Application:
+
+      ![Analysis Model Dynamic](https://github.com/user-attachments/assets/36056a29-6118-4204-a7c3-d76cc1fec8c6)
