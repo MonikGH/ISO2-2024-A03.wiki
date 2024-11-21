@@ -1,0 +1,1 @@
+## What has been done in Iteration 7? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-DIEGO%20GARCIA-gray)
