@@ -57,6 +57,7 @@ This phase includes the development of the following tasks on our `.vpp`:
 
 ## Analysis
 ![image](https://github.com/user-attachments/assets/2bace231-d68a-4a49-a883-645557a78c2e)
+> ⚠️**Note 3:** I had to make a little change on Requirements Phase that is why it is appearing there between Analysis Phase work hours. By the way, in order not to show things like this that can generate confussion, as we are not working at the same time in two different phases, I have changed it in the Inputation Excel Page to Fixing Errors.
 
 This phase includes the development of the following tasks on our `.vpp`:
 * **Static View's Class Diagram**: 
