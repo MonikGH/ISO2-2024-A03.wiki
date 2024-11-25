@@ -82,3 +82,29 @@ This phase includes the development of the following tasks on our `.vpp`:
        
   
       ![image](https://github.com/user-attachments/assets/9b05890e-f1bf-4aaf-b2c6-34a243af3692) 
+
+## Design
+
+![image](https://github.com/user-attachments/assets/eeb508e0-084d-4322-923f-c11e040fac1b)
+
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Design Class Diagram**: 
+    - Client Application:
+      
+      ![DesignStaticComponent6_Client](https://github.com/user-attachments/assets/20a63d64-7e85-4f62-8693-ba7a68fa3d00)
+
+    - Server Application:
+         
+      ![DesignStaticComponent6_Server6](https://github.com/user-attachments/assets/68efee01-eee4-434f-8451-ef686a98fa05) 
+
+* **Dynamic View's** Communication Diagram:  
+    - Client Application:
+    
+      ![DesignDynamicComponent6_Client](https://github.com/user-attachments/assets/c05846ba-cc3b-4cbe-8d72-fca3a69a5e3d)
+
+    - Server Application:
+
+      ![DesignDynamicComponent6_Server](https://github.com/user-attachments/assets/27f1c925-2b04-439d-9273-d4699db3a53d)
+
+      
