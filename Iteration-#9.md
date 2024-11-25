@@ -66,3 +66,26 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Server Application:
 
       ![Analysis Model Dynamic](https://github.com/user-attachments/assets/36056a29-6118-4204-a7c3-d76cc1fec8c6)
+
+## Design
+![Hours on Design](https://github.com/user-attachments/assets/bd931092-898c-4cce-9f3f-aacb8b0bf4bd)
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Class Diagram**: 
+    - Client Application:
+       
+       ![Design Model Static](https://github.com/user-attachments/assets/83152948-3816-4e47-88f8-9d2d244fc624)
+
+    - Server Application:
+
+       ![Design Model Static](https://github.com/user-attachments/assets/7c202dba-9bb0-4215-82c5-7acd5bd572f4)
+
+
+* **Dynamic View's** Sequence Diagram:  
+    - Client Application:
+
+      ![Design Model Dynamic](https://github.com/user-attachments/assets/5042c6aa-ec24-4446-a0ad-867a8e05bbb2)
+
+    - Server Application:
+
+      ![Design Model Dynamic](https://github.com/user-attachments/assets/1110925c-a9bc-401e-b073-0fe287c95f71)
