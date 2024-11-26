@@ -78,7 +78,7 @@ This phase includes the development of the following tasks on our `.vpp`:
 * **Static View's Design Class Diagram**: 
     - Client Application:
       
-      ![image](https://github.com/user-attachments/assets/777e123c-cffb-4751-ad80-bda007b3a8d0)
+      ![image](https://github.com/user-attachments/assets/7c75a4cd-b37e-4f27-89bc-a8e71de4fc44)
 
     - Server Application:
          
