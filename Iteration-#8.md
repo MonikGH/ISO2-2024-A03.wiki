@@ -71,7 +71,7 @@ This phase includes the development of the following tasks on our `.vpp`:
       ![image](https://github.com/user-attachments/assets/dc43886c-185b-491f-a513-2658e0e972cc)
 
 ## Design
-![image](https://github.com/user-attachments/assets/3795c9cb-cc59-4850-a10f-e1d07c7ed1a9)
+![image](https://github.com/user-attachments/assets/3fe79370-b92c-4893-bba5-3f70bad34751)
 
 
 This phase includes the development of the following tasks on our `.vpp`:
