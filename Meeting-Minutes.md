@@ -556,3 +556,64 @@ The meeting was called to order at 15:30 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González
     - 16/11/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #11 - 26/11/2024
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## Agenda
+
+### Task 1: Diego's Departure
+
+#### **Discussion**
+After encountering several challenges with Diego's contributions, our management has decided to reassign him to another team where his skills and assistance will be more valuable. This decision has raised questions about how the iterations he was responsible for will be managed moving forward.
+
+#### **Outcome**
+- Due to time constraints, we will not be able to complete Diego's iterations as initially planned. This situation is regarded as an exceptional case. In a real-world scenario, the project would continue, albeit with a longer timeline to accommodate the additional work.
+- This situation has prompted a period of reflection on potential mistakes we may have made in our approach or processes. Through this introspection, we have reached meaningful conclusions that not only apply to the development of this project but also offer valuable lessons for our personal and professional lives.
+
+### Task 2: Enhancing the Design of Our Visual Wiki
+
+#### **Discussion**
+During the most recent lab session, we observed an opportunity for improvement in the design of our visual wiki. While we have a wealth of information, much of it is not presented in a graphical or visually engaging format.
+
+#### **Outcome**
+- We have decided to incorporate more visual elements into our meeting minutes and wiki pages. This will improve clarity and engagement, making the information more accessible and easier to understand.
+
+### Task 4: Review of how working is going
+- **Discussion:** 
+   - Review of to see if we are under or over budget and how we are going to respect to agenda.
+- **Outcome:** 
+    - This is our current situtation: 
+    We are under-budget, but we have to take into account that iterations from 6 to 11 are not finished yet
+  
+    ![image](https://github.com/user-attachments/assets/5e5e6e46-0bba-4aa6-a2ed-3d1084bd1043)
+
+    So here we can observe the worked hours percentage respecting the total hours estimated in the agenda: 
+    
+    ![image](https://github.com/user-attachments/assets/171d105b-0451-4df6-8468-90c3176d0aff)
+
+## 3. Next Steps
+- **18.11.2024** Construction phase must be ended by 13/12/2024.
+
+## 4. Errors
+* Wiki pages need to be more visually appealing to enhance understanding and accessibility of data.
+
+## 5. Next Meeting
+- **Date:** 26/11/2024  
+- **Time:** 16:00
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:30**.
+- Prepared by: 
+    - Mónica Novillo González
+    - 03/12/2024
