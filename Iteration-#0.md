@@ -122,6 +122,9 @@ As a curiosity, total money earned by each person can also be consulted.
 
 The whole Excel file can be checked on [this file](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0Br4yLIKAcoo7vbINCZnCevw?e=5yaZ2P).
 
+Additionally, this is how the agenda looks like:
+![image](https://github.com/user-attachments/assets/e9426ccf-7b19-4abb-987b-8a0a87c2472f)
+
 # Versioning
 During this iteration, versioning for each Component was also agreed:
 * MAJOR starting from 0: Will not be incremented.
