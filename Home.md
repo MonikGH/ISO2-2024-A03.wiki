@@ -1,1 +1,44 @@
 # Welcome to the ISO2-2024-A03 wiki!
+
+## Participants
+
+* Mónica Novillo González (**LEADER**).
+* Daniel Sánchez Castro (**SECRETARY**).
+* Rodrigo Palomares Céspedes.
+* Antonio Huertos Soto.
+* Carlos Naranjo Calderón.
+
+In this wiki all information about our ISO II project can be found:
+
+* There is a [Branching Design page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design), in which we explain how are we managing the branches and commits, as well as the standarization for all commits.
+* In the [Meeting Minutes page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes) we document every topic treated in the weekly and extraordinary meetings.
+* An [Old Versions page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Old-versions) was created to document every change we do in the different pages of the wiki. It is important to remark that in this page only **modifications** are documented, not additions or updates. Previous errors are explanied and the modificaitons are justified.
+* We have a page for each iteration, made by the person who developed it and in there you can find for every phase of the iteration the diagrams, screenshots and the time spent on it.
+
+A set of iterations has been asigned to each member*:
+
+* Mónica Novillo González: [Iteration 3](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%233) and [Iteration 6](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%236).
+* Daniel Sánchez Castro: [Iteration 1](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%231) and [Iteration 9](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%239).
+* Rodrigo Palomares Céspedes: [Iteration 2](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%232), [Iteration 8](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%238). and [Iteration 14](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2314).
+* Antonio Huertos Soto: [Iteration 4](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%234), [Iteration 10](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2310) and [Iteration 13](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2313).
+* Carlos Naranjo Calderón: [Iteration 5](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%235) and [Iteration 11](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2311).
+
+For the testing part in the theoretical work we made 3 different repositories, one for each exercise:
+
+* [Exercise 1](https://github.com/MonikGH/ISO2-2024-A03-Testing-P1).
+* [Exercise 2](https://github.com/MonikGH/ISO2-2024-A03-Testing-P2).
+* [Exercise 3](https://github.com/MonikGH/ISO2-2024-A03-Testing-P3).
+
+The different technologies used were:
+
+* Visual Paradigm 17.1
+* Microsoft Office 365 (Word, Excel and OneDrive)
+* Eclipse IDE 2024-09
+* Java 8
+* Maven 3.9.9
+* JUnit 4.13
+* Git 2.47
+* GitHub
+
+
+> *⚠️ Due to the fact that some members have left the group, not all iterations will be developed.
