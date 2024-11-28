@@ -56,7 +56,7 @@ This phase includes the development of the following tasks on our `.vpp`:
       ![AnalysisStaticComponent1_Server](https://github.com/user-attachments/assets/e9bed76e-871a-436b-bc71-585fdf7398e3)
 
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's Communication Diagram**:  
     - Client Application:
       
       ![AnalysisDynamicComponent1_Client](https://github.com/user-attachments/assets/913b985f-31c5-4fc8-9258-07dd8a96234d)
@@ -79,7 +79,7 @@ This phase includes the development of the following tasks on our `.vpp`:
          
      ![DesignStaticComponent1_Server](https://github.com/user-attachments/assets/41c834ed-101f-419e-9f7c-cbe38971650d)
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's Communication Diagram**:  
     - Client Application:
     
       ![DynamicDesignComponent1_Client](https://github.com/user-attachments/assets/91be0f2e-1765-44dc-a3f0-e9d4063dc1f5)
