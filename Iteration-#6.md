@@ -98,7 +98,7 @@ This phase includes the development of the following tasks on our `.vpp`:
          
       ![DesignStaticComponent6_Server6](https://github.com/user-attachments/assets/68efee01-eee4-434f-8451-ef686a98fa05) 
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's** Sequence Diagram:  
     - Client Application:
     
       ![DesignDynamicComponent6_Client](https://github.com/user-attachments/assets/c05846ba-cc3b-4cbe-8d72-fca3a69a5e3d)
@@ -107,4 +107,15 @@ This phase includes the development of the following tasks on our `.vpp`:
 
       ![DesignDynamicComponent6_Server](https://github.com/user-attachments/assets/27f1c925-2b04-439d-9273-d4699db3a53d)
 
-      
+## Implementation
+![image](https://github.com/user-attachments/assets/e1589826-689b-43e0-9046-f27869274065)
+
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying **Forwarding Engineering**: 
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/14bbf229-914f-4524-85ce-d762fc416574)
+
+* Server Application:
+    
+  ![image](https://github.com/user-attachments/assets/1680372d-9feb-4b32-a6aa-7d098f173768)     
