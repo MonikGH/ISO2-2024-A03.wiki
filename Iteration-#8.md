@@ -92,3 +92,16 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Server Application:
 
       ![image](https://github.com/user-attachments/assets/25a027a5-1135-47db-841a-b296474adf67)
+
+## Implementation
+![image](https://github.com/user-attachments/assets/1487e68b-7996-45f7-9e8e-e8f537256818)
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying **Forwarding Engineering**: 
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/07e7ece1-4b42-4ffa-a8a6-ea50a001534f)
+
+* Server Application:
+    
+  ![image](https://github.com/user-attachments/assets/99157592-8df7-44c0-b7c3-0cccfc323e34)
+
