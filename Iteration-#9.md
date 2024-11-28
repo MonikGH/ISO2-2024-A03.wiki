@@ -58,7 +58,7 @@ This phase includes the development of the following tasks on our `.vpp`:
 
       ![Analysis Model Static](https://github.com/user-attachments/assets/aecd9c45-685c-4c1a-b8a1-aa48c5dfe8e3)
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's Communication Diagram**:  
     - Client Application:
 
       ![Analysis Model Dynamic](https://github.com/user-attachments/assets/43dfd7bc-18a0-4fee-8b65-019eb6190582)
@@ -81,7 +81,7 @@ This phase includes the development of the following tasks on our `.vpp`:
        ![Design Model Static](https://github.com/user-attachments/assets/7c202dba-9bb0-4215-82c5-7acd5bd572f4)
 
 
-* **Dynamic View's** Sequence Diagram:  
+* **Dynamic View's Sequence Diagram**:  
     - Client Application:
 
       ![Design Model Dynamic](https://github.com/user-attachments/assets/5042c6aa-ec24-4446-a0ad-867a8e05bbb2)
