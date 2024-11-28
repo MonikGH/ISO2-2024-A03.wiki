@@ -84,7 +84,7 @@ This phase includes the development of the following tasks on our `.vpp`:
          
       ![image](https://github.com/user-attachments/assets/29b86ba2-3972-4b25-b41a-954f61a49b29) 
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's** Sequence Diagram:  
     - Client Application:
     
       ![image](https://github.com/user-attachments/assets/6255ae22-23aa-411a-b280-c4038d235fda)
