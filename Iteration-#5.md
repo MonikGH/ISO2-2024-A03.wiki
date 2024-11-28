@@ -87,7 +87,7 @@ This phase includes the development of the following tasks on our `.vpp`:
          
       ![DCDComponent5_server](https://github.com/user-attachments/assets/27d8323a-509a-45b3-95b8-c76758e9f9fa) 
 
-* **Dynamic View's** Communication Diagram:  
+* **Dynamic View's** Sequence Diagram:  
     - Client Application:
     
       ![SDComponent5_client](https://github.com/user-attachments/assets/4f81e1f3-afad-4697-9de9-8be9bda4b83d)
