@@ -1,3 +1,7 @@
+> ⚠️**Note 1:** Initially, the edits of the wiki pages for iteration 4 and 10 has not been made according to the agenda (but they are correct in the branches), this means that maybe the hours of the commits of the pages are not correct. Nevertheless for the last commit which is the one prior to this one, the commit was made at the correct time but its name is wrong 'iteration 11'. Now it is correct for this commit.
+
+> ⚠️**Note 2:** Initially, the contents of the iteration 4 page commits are not right, the commits are not incremental and just show the final edit including all RADIT phases (my mate did change my final page for just adding an extra note in the last commit (Note 3)). The same happens with the edits of iteration 10 which even though they are incremental, the remaining phases of RADIT are a copy of the ones in iteration 4. Now it is correct.
+
 ## What has been done in Iteration 10? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-ANTONIO%20HUERTOS-blue)
 The **Functional Requirement 12** has been mapped to **Use Case 12**, defined at [Iteration #0 FR12](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-quality-managers). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
@@ -10,7 +14,7 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 4. [Implementation](#implementation)
 5. [Testing](#testing)
 
-> ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+> ⚠️**Note 3:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
 ## Requirements
 ![image](https://github.com/user-attachments/assets/496e870b-da6e-4703-a51b-1f88f3d2916a)
