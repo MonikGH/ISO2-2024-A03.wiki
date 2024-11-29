@@ -105,3 +105,15 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
     
   ![image](https://github.com/user-attachments/assets/99157592-8df7-44c0-b7c3-0cccfc323e34)
 
+## Testing
+![image](https://github.com/user-attachments/assets/55480e3b-d51c-4979-beda-4ba27e5994b9)
+
+On this phase the implemented code will be tested making use of unitary tests:
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/bcd94db5-9630-48ea-82c4-104c8bae575e)
+
+* Server Application:
+         
+  ![image](https://github.com/user-attachments/assets/53e738c3-c52d-4943-ba77-946129ae5079)
+
