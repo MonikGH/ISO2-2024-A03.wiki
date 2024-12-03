@@ -1,1 +1,50 @@
-gitkeep
+## What has been done in Iteration 13? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-ANTONIO%20HUERTOS-blue)
+The **Functional Requirement 10** has been mapped to **Use Case 10**, defined at [Iteration #0 FR10](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-stakeholders). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
+
+Since this iteration is part of **Construction Phase**, the use case developed is less critical than the ones of the **Elaboration Phase**. In this case, data stakeholders will be provided with a data quality report about the corresponding data asset map.
+
+## Index
+1. [Requirements](#requirements)
+2. [Analysis](#analysis)
+3. [Design](#design)
+4. [Implementation](#implementation)
+5. [Testing](#testing)
+
+> ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+
+## Requirements
+![image](https://github.com/user-attachments/assets/cc878268-bbc6-45ef-b84f-2c0a3e2199e3)
+
+This phase includes the development of the following tasks on our `.vpp`:
+
+* **Textual Analysis** of the Use Case.
+  - Client Application:
+
+      ![image](https://github.com/user-attachments/assets/64e998aa-0601-4743-8641-79d6daa1aa76)
+
+  - Server Application:
+
+      ![image](https://github.com/user-attachments/assets/d74cc4b3-02b6-4db0-b677-7251679018ce)
+
+* **Use Case Diagram**
+    - Client Application:
+      
+      ![image](https://github.com/user-attachments/assets/e4cab775-1527-430d-bf90-6c54e8fba010)
+
+    - Server Application:
+      
+      ![image](https://github.com/user-attachments/assets/4ee1fbbe-c6c1-4415-ad9b-d21dc375e73e)
+
+* **Basic Workflow**: 
+    - Client Application:
+
+            
+      ![image](https://github.com/user-attachments/assets/3c4a1bde-fb36-428d-9557-2b77b6920e55)
+
+
+    - Server Application:
+         
+            
+      ![image](https://github.com/user-attachments/assets/61213bf6-3ae5-4231-8119-250174943821)
+
+
