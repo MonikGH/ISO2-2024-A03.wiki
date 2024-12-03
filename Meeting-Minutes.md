@@ -617,3 +617,66 @@ During the most recent lab session, we observed an opportunity for improvement i
 - Prepared by: 
     - Mónica Novillo González
     - 03/12/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #12 - 03/12/2024
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## Agenda
+### Task 1: Changed way in which data is represented
+- **Discussion:** 
+  - During the review process to improve the appeal of our work and the wiki page, we identified an issue with how we were presenting the budget information for each iteration. 
+  - Previously, the budget status for each iteration was displayed cumulatively, incorporating the outcomes of previous iterations. This approach lacked clarity and made it difficult to interpret the situation of individual iterations in isolation.
+- **Outcome:** 
+    - To address this, we introduced a second table that focuses on the overall budget status across all iterations.
+    - In the original table, we now represent each iteration’s budget status independently, without considering previous iterations. This provides a clearer view of how each iteration performed relative to the estimated budget.
+The new approach resulted in the following two tables:
+1. **Overall Current Budget Situation:** Displays the cumulative budget performance across all iterations.
+
+   ![image](https://github.com/user-attachments/assets/5aa60678-6936-4cea-b36b-0c8c066c9fb9)
+
+2. **Iteration-Specific Budget Status:** Provides a breakdown of each iteration’s budget performance, evaluated independently against the estimated budget. 
+      
+   ![image](https://github.com/user-attachments/assets/526b418f-d246-4e6f-84f5-d895dc4820d3)
+
+### Task 2: Review of how working is going
+- **Discussion:** 
+   - Review of to see if we are under or over budget and how we are going to respect to agenda.
+- **Outcome:** 
+    - This is our current situtation: 
+    We are under-cost as shown in the graphics.
+      
+    ![image](https://github.com/user-attachments/assets/a63932eb-13ae-4e32-8127-4be0f56ae8a8)
+
+    So here we can observe the worked hours percentage respecting the total hours estimated in the agenda: 
+    
+    ![image](https://github.com/user-attachments/assets/ba4477ff-6f46-422c-801f-1d761f13d6cf)
+
+As in my last iteration (iteration 3) I was over costs, I have to work faster as I did in iteration 6, where I have been under costs. This has result in a balanced situation. 
+By the way it is interesting to comment that by this date, we have finished all iterations but 13 and 14, which is what is programmed in our agenda.
+    
+
+## 3. Next Steps
+- **18.11.2024** Construction phase must be ended by 13/12/2024.
+
+## 4. Errors
+* Mistake in the way data was shown in the our hour's inputation file. Now it is show more clearly.
+
+## 5. Next Meeting
+- **Date:** 10/12/2024  
+- **Time:** 16:00
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:15**.
+- Prepared by: 
+    - Mónica Novillo González
+    - 03/12/2024
