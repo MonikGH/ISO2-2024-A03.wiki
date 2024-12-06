@@ -2,6 +2,8 @@
 
 > ⚠️**Note 2:** Initially, the contents of the iteration 4 page commits are not right, the commits are not incremental and just show the final edit including all RADIT phases (my mate did change my final page for just adding an extra note in the last commit (Note 3)). The same happens with the edits of iteration 10 which even though they are incremental, the remaining phases of RADIT are a copy of the ones in iteration 4. Now it is correct.
 
+> ⚠️**Note 3:** Initially, the modifications on the vpps of visual paradigm were done including weekends (maybe the last modification of a diagram is Saturday) which does not respect the working hours. Until iteration 13 (iteration 4 and 10 are the ones in this trouble) this error is not fixed.
+
 ## What has been done in Iteration 10? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-ANTONIO%20HUERTOS-blue)
 The **Functional Requirement 12** has been mapped to **Use Case 12**, defined at [Iteration #0 FR12](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-quality-managers). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
@@ -14,7 +16,7 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 4. [Implementation](#implementation)
 5. [Testing](#testing)
 
-> ⚠️**Note 3:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+> ⚠️**Note 4:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
 ## Requirements
 ![image](https://github.com/user-attachments/assets/496e870b-da6e-4703-a51b-1f88f3d2916a)
