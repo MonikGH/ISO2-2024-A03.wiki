@@ -2,6 +2,8 @@
 
 > ⚠️**Note 2:** Initially, the contents of the iteration 4 page commits are not right, the commits are not incremental and just show the final edit including all RADIT phases (my mate did change my final page for just adding an extra note in the last commit (Note 3)). The same happens with the edits of iteration 10 which even though they are incremental, the remaining phases of RADIT are a copy of the ones in iteration 4. Now it is correct.
 
+> ⚠️**Note 3:** Initially, the modifications on the vpps of visual paradigm were done including weekends (maybe the last modification of a diagram is Saturday) which does not respect the working hours. Until iteration 13 (iteration 4 and 10 are the ones in this trouble) this error is not fixed.
+
 ## What has been done in Iteration 4? ![Static Badge](https://img.shields.io/badge/DONE%20BY:-ANTONIO%20HUERTOS-blue)
 The **Functional Requirement 8** has been mapped to **Use Case 8**, defined at [Iteration #0 FR8](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#data-stakeholders). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
@@ -14,11 +16,11 @@ Since this iteration is part of **Elaboration Phase**, the use case developed is
 4. [Implementation](#implementation)
 5. [Testing](#testing)
 
-> ⚠️**Note 3:** Initially, we did not create two different `.vpp` files for the client and server applications, which was incorrect since they are separate applications. By the end of the **Elaboration Phase**, these files were divided as we realized about our error.
-
-> ⚠️**Note 4:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+> ⚠️**Note 4:** Initially, we did not create two different `.vpp` files for the client and server applications, which was incorrect since they are separate applications. By the end of the **Elaboration Phase**, these files were divided as we realized about our error.
 
 > ⚠️**Note 5:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
+
+> ⚠️**Note 6:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separaed `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
 ## Requirements
 ![image](https://github.com/user-attachments/assets/16afb310-170f-4811-8d5f-149ec9b0c05c)
@@ -26,7 +28,7 @@ Since this iteration is part of **Elaboration Phase**, the use case developed is
 This phase includes the development of the following tasks on our `.vpp`: 
 * **Textual Analysis** of the Use Case. This will be exactly the same for client and server application:
 ![image](https://github.com/user-attachments/assets/cbed5620-780a-4708-9d7c-3ebe35d67567)
-> ⚠️**Note 6:** The same Textual Analysis was conducted for both the client and the server, which was incorrect as the "System Client" actor is specific to the server.
+> ⚠️**Note 7:** The same Textual Analysis was conducted for both the client and the server, which was incorrect as the "System Client" actor is specific to the server.
 * **Use Case Diagram**
     - Client Application:
       
