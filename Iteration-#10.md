@@ -79,7 +79,7 @@ This phase includes the development of the following tasks on our `.vpp`:
   
       ![image](https://github.com/user-attachments/assets/e5db8bb9-0cae-456c-bcd9-51e9f6fe691c)
 
-
+> ⚠️**Note 5:** An error has been corrected, in Design "Server Application" did not appear for its dynamic view.
 ## Design
 ![image](https://github.com/user-attachments/assets/19050b46-fd1c-4bbe-b524-b1fec7b79fd3)
 
@@ -98,7 +98,7 @@ This phase includes the development of the following tasks on our `.vpp`:
     
       ![image](https://github.com/user-attachments/assets/52f4ee7e-0dc3-4bde-ad11-fc1de5823186)
 
-    - Client Application:
+    - Server Application:
 
       ![image](https://github.com/user-attachments/assets/ca95ab76-8ab9-4a83-8731-45693cae56ae)
 
