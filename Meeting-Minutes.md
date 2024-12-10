@@ -680,3 +680,55 @@ By the way it is interesting to comment that by this date, we have finished all 
 - Prepared by: 
     - Mónica Novillo González
     - 03/12/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #13 - 10/12/2024
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+
+## 1. Call to Order
+The meeting was called to order at 16:00 by Mónica Novillo González.
+
+## Agenda
+### Task 1: Extra tasks hours inputation
+- **Discussion:** 
+  - Secondary tasks (e.g., meetings, `.vpp` file editing) require significant effort and should be compensated. These activities are essential for project progress and must be reflected in our time tracking records.
+
+- **Outcome:** 
+  -  **Compensation:** €10/hour for all secondary tasks.
+  - **Time Tracking:** Activities will be recorded in the [Inputation Hours](https://pruebasaluuclm-my.sharepoint.com/:x:/r/personal/daniel_sanchez55_alu_uclm_es/Documents/Software%20Engineering%20Lab/Project/Time%20worked.xlsx?d=w2ac6beba02884dd78efcf7e9db5d8a15&csf=1&web=1&e=bndXaF) Excel file with specific tags for differentiation.
+
+### Task 2: Review of how working is going
+- **Discussion:** 
+   - Review of to see if we are under or over budget and how we are going to respect to agenda.
+- **Outcome:** 
+    - This is our current situtation: 
+    We are under-cost as shown in the graphics.
+      
+    <img width="1129" alt="image" src="https://github.com/user-attachments/assets/60b26e9f-fe8a-47e0-adaa-427bb6d33711">
+
+    So here we can observe the worked hours percentage respecting the total hours estimated in the agenda: 
+    
+    <img width="788" alt="image" src="https://github.com/user-attachments/assets/b3c85e82-fb29-4f03-9c7f-ed50ace8a5fb">
+
+   
+## 3. Next Steps
+- **13.12.2024** Construction phase must be ended by 13/12/2024.
+
+## 4. Errors
+* Meeting hours and extra tasks inputation hours were not took into account.
+
+## 5. Next Meeting
+- **Date:** 13/12/2024  
+- **Time:** 11:30
+
+## 6. Adjournment
+- **The meeting was adjourned at 16:15**.
+- Prepared by: 
+    - Mónica Novillo González
+    - 03/12/2024
