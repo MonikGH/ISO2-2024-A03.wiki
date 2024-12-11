@@ -72,3 +72,24 @@ This phase includes the development of the following tasks on our `.vpp`:
   
       ![image](https://github.com/user-attachments/assets/bb0efcf0-5421-402c-b89e-2a0e101a8548)
 
+## Design
+![image](https://github.com/user-attachments/assets/98554e59-0d55-49da-b59c-a36afdae46ea)
+
+This phase includes the development of the following tasks on our `.vpp`:
+* **Static View's Design Class Diagram**: 
+    - Client Application:
+      
+      ![image](https://github.com/user-attachments/assets/82f13f8a-385a-40fd-a296-b0e43aef2222)
+
+    - Server Application:
+         
+      ![image](https://github.com/user-attachments/assets/451951e0-6590-4c7d-84a4-5b8a9dfa534f)
+
+* **Dynamic View's** Communication Diagram:  
+    - Client Application:
+    
+      ![image](https://github.com/user-attachments/assets/aa2e7960-d3b7-483d-a3a8-a41eea159e6e)
+
+    - Server Application:
+
+      ![image](https://github.com/user-attachments/assets/af92cc19-8356-4498-a05d-8fbf7e18577e)
