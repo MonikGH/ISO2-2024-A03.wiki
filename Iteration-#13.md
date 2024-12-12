@@ -14,6 +14,8 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 
 > ⚠️**Note 2:** Initially, the modifications on the vpps of visual paradigm were done including weekends (maybe the last modification of a diagram is Saturday) which does not respect the working hours. Until iteration 13 (iteration 4 and 10 are the ones in this trouble) this error is not fixed. The error in iteration 13 is fixed from Design onwards.
 
+> ⚠️**Note 3:** Until now, the priority specified for this iteration was "medium" and should be "low", so in the project management window of the component itself and its diagrams, the priority should be low. It is changed in the global vpp.
+
 ## Requirements
 ![image](https://github.com/user-attachments/assets/cc878268-bbc6-45ef-b84f-2c0a3e2199e3)
 
@@ -107,3 +109,15 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
 * Server Application:
 
   ![image](https://github.com/user-attachments/assets/01b3de17-1b54-4802-863f-aa2ee4a29c08)
+
+## Testing
+![image](https://github.com/user-attachments/assets/97ea67ef-b2df-410d-8d9b-d789c037e22a)
+
+On this phase the implemented code will be tested making use of unitary tests:
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/5f730b64-9c76-48e2-890e-a4f9305af2e7)
+
+* Server Application:
+         
+  ![image](https://github.com/user-attachments/assets/bca8442c-d695-4407-8f3f-dcccf9f9540c)
