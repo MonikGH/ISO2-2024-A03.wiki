@@ -22,6 +22,9 @@ A set of iterations has been asigned to each member*:
 * Rodrigo Palomares Céspedes: [Iteration 2](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%232), [Iteration 8](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%238). and [Iteration 14](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2314).
 * Antonio Huertos Soto: [Iteration 4](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%234), [Iteration 10](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2310) and [Iteration 13](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2313).
 * Carlos Naranjo Calderón: [Iteration 5](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%235) and [Iteration 11](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2311).
+* Diego García Álvarez: [Iteration 7](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%237), [Iteration 12](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2312) and [Iteration 15](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%2315).
+
+> *⚠️ Due to the fact that some members have left the group, not all iterations will be developed.
 
 For the testing part in the theoretical work we made 3 different repositories, one for each exercise:
 
@@ -39,6 +42,3 @@ The different technologies used were:
 * JUnit 4.13
 * Git 2.47
 * GitHub
-
-
-> *⚠️ Due to the fact that some members have left the group, not all iterations will be developed.
