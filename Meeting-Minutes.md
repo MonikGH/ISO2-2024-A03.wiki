@@ -732,3 +732,61 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González
     - 03/12/2024
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+# Meeting Minutes #14 - 13/12/2024 END OF CONSTRUCTION PHASE
+
+### Participants (5)
+- MÓNICA NOVILLO GONZÁLEZ
+- CARLOS NARANJO CALDERÓN 
+- DANIEL SÁNCHEZ CASTRO
+- ANTONIO HUERTOS SOTO
+- RODRIGO PALOMARES CÉSPEDES
+
+## 1. Call to Order
+The meeting was called to order at 11:30 by Mónica Novillo González.
+
+## Agenda
+### Task 1: Accepting Pull Requests and Fixing Failures 
+- **Discussion:** 
+  - As of today, we have concluded the Construction Phase. I reviewed and accepted the pull requests, merging them into the main branch. During this process, it was noted that two team members, Rodrigo and Antonio, did not update the `pom.xml` file as required.  
+- **Outcome:** 
+  -  To address this issue, we need to make two commits: one on the client branch and one on the server branch, to fix the errors and also to include the global `.vpp` files. According to best practices, this situation would typically require creating a **hotfix branch** to manage the corrections systematically. However, we overlooked this step during the process.
+
+### Task 2: Review of how working has gone & Analysis
+- **Discussion:** 
+   - Review of to see if we are under or over budget and how we are going to respect to agenda.
+- **Outcome:** 
+    - This is our current and final situtation: 
+    We are under-cost as shown in the graphics.
+          
+    ![image](https://github.com/user-attachments/assets/117b4b29-4055-4a8b-8c02-c858b49c0b85)
+
+    So here we can observe the worked hours percentage respecting the total hours estimated in the agenda. As the construction phase has ended, it is 
+    observable that we are under cost: 
+    
+    ![image](https://github.com/user-attachments/assets/5bdd4c7b-1273-4e2b-aaba-9e815ffa21dd)
+
+The current graphics do not include "Management hours," which encompass meetings and other sub-tasks we have carried out. A complete overview of the situation will be detailed in the project history, available on our wiki page. Initially, we didn't estimate the hours required to handle these tasks. This oversight has been a valuable learning experience for us. 
+Regarding the recent meeting minutes, we have now included the hours worked by both Alban and Diego in the costs, despite the fact that they did not complete the project with us. Specifically, Diego's iterations were not fully developed, resulting in what could be considered "lost money." However, such situations are a natural part of project management and provide us lessons for the future.   
+   
+## 3. Next Steps
+- **20.12.2024:** Add a personal opinion about this laboratory project to the wiki page.  
+- **20.12.2024:** Document the history of this project on the wiki page.  
+- **20.12.2024:** If possible, enhance the overall design and layout of the wiki page to make it more visually appealing.
+- **20.12.2024:** End of Transition Phase.
+
+## 4. Errors
+* No hotfix branch was created for solving errors.  
+* The current graphics do not include "Management hours," which encompass meetings and other sub-tasks we have carried out.  
+  - This omission means the total effort is not accurately reflected. A complete overview will be detailed in the project history on the wiki page.  
+  - Initially, we did not estimate the hours required to handle these tasks, which has been a valuable learning experience.  
+* In the recent meeting minutes, we included the hours worked by both Alban and Diego in the costs:  
+  - Alban and Diego did not complete the project with us.  
+  - Diego's iterations were not fully developed, resulting in what could be considered "lost money."  
+  - This situation highlights the importance of better tracking and planning for resources in future projects.  
+
+## 5. Adjournment
+- **The meeting was adjourned at 13:00**.
+- Prepared by: 
+    - Mónica Novillo González
+    - 13/12/2024
