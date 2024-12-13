@@ -16,6 +16,8 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 
 > ⚠️**Note 3:** Until now, the priority specified for this iteration was "medium" and should be "low", so in the project management window of the component itself and its diagrams, the priority should be low. It is changed in the global vpp.
 
+> ⚠️**Note 4:** For component 13, for iteration and testing phases, the "pom" file showed is not the correct one because the original one already generated as template was not modified as the correct pom files were used locally.
+
 ## Requirements
 ![image](https://github.com/user-attachments/assets/cc878268-bbc6-45ef-b84f-2c0a3e2199e3)
 
