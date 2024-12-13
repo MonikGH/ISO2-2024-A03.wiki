@@ -731,7 +731,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - **The meeting was adjourned at 16:15**.
 - Prepared by: 
     - Mónica Novillo González
-    - 03/12/2024
+    - 10/12/2024
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Meeting Minutes #14 - 13/12/2024 END OF CONSTRUCTION PHASE
 
@@ -759,12 +759,14 @@ The meeting was called to order at 11:30 by Mónica Novillo González.
     - This is our current and final situtation: 
     We are under-cost as shown in the graphics.
           
-    ![image](https://github.com/user-attachments/assets/117b4b29-4055-4a8b-8c02-c858b49c0b85)
+
+    ![image](https://github.com/user-attachments/assets/5bdd4c7b-1273-4e2b-aaba-9e815ffa21dd)
 
     So here we can observe the worked hours percentage respecting the total hours estimated in the agenda. As the construction phase has ended, it is 
     observable that we are under cost: 
     
-    ![image](https://github.com/user-attachments/assets/5bdd4c7b-1273-4e2b-aaba-9e815ffa21dd)
+    ![image](https://github.com/user-attachments/assets/117b4b29-4055-4a8b-8c02-c858b49c0b85)
+    
 
 The current graphics do not include "Management hours," which encompass meetings and other sub-tasks we have carried out. A complete overview of the situation will be detailed in the project history, available on our wiki page. Initially, we didn't estimate the hours required to handle these tasks. This oversight has been a valuable learning experience for us. 
 Regarding the recent meeting minutes, we have now included the hours worked by both Alban and Diego in the costs, despite the fact that they did not complete the project with us. Specifically, Diego's iterations were not fully developed, resulting in what could be considered "lost money." However, such situations are a natural part of project management and provide us lessons for the future.   
