@@ -18,6 +18,8 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 
 > ⚠️**Note 4:** For component 13, for iteration and testing phases, the "pom" file showed is not the correct one because the original one already generated as template was not modified as the correct pom files were used locally.
 
+> ⚠️**Note 5:** The image for seeing testing hours was wrong. Now it is right.
+
 ## Requirements
 ![image](https://github.com/user-attachments/assets/cc878268-bbc6-45ef-b84f-2c0a3e2199e3)
 
@@ -113,7 +115,7 @@ On this phase the diagram's methods and classes will be generated in Eclipse by 
   ![image](https://github.com/user-attachments/assets/01b3de17-1b54-4802-863f-aa2ee4a29c08)
 
 ## Testing
-![image](https://github.com/user-attachments/assets/97ea67ef-b2df-410d-8d9b-d789c037e22a)
+![image](https://github.com/user-attachments/assets/f9a53f33-cd1d-4318-b1cf-d6c288627185)
 
 On this phase the implemented code will be tested making use of unitary tests:
 * Client Application:
