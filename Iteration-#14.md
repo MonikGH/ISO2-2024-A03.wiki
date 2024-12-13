@@ -12,7 +12,7 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 
 > ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
-> ⚠️**Note 3:** Until now, the priority specified for this iteration was "medium" and should be "low", so in the project management window of the component itself and its diagrams, the priority should be low. It is changed in the global vpp.
+> ⚠️**Note 2:** Until now, the priority specified for this iteration was "medium" and should be "low", so in the project management window of the component itself and its diagrams, the priority should be low. It is changed in the global vpp.
 
 ## Requirements
 ![image](https://github.com/user-attachments/assets/c4d8f829-552b-434d-acca-5ec1819a8c53)
