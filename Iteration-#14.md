@@ -12,6 +12,8 @@ Since this iteration is part of **Construction Phase**, the use case developed i
 
 > ⚠️**Note 1:** Due to limited resources, it was impossible to generate all components in a single `.vpp`. In other words, each team member has been doing its own commits on separated `.vpp` files. As a workaround, at the end of each cycle's phase, we manually copy the generated diagrams.
 
+> ⚠️**Note 3:** Until now, the priority specified for this iteration was "medium" and should be "low", so in the project management window of the component itself and its diagrams, the priority should be low. It is changed in the global vpp.
+
 ## Requirements
 ![image](https://github.com/user-attachments/assets/c4d8f829-552b-434d-acca-5ec1819a8c53)
 
@@ -93,3 +95,27 @@ This phase includes the development of the following tasks on our `.vpp`:
     - Server Application:
 
       ![image](https://github.com/user-attachments/assets/af92cc19-8356-4498-a05d-8fbf7e18577e)
+
+## Implementation
+![image](https://github.com/user-attachments/assets/d86e96a0-731b-4954-987b-99464e138e30)
+
+On this phase the diagram's methods and classes will be generated in Eclipse by applying **Forwarding Engineering**: 
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/16177eb6-2d81-41a1-b85c-a385f27dc993)
+
+* Server Application:
+
+  ![image](https://github.com/user-attachments/assets/18b57453-a3a7-479c-ac8c-dd0b06a0a289)
+
+## Testing
+![image](https://github.com/user-attachments/assets/aa2991fd-14cb-47cc-835d-6ce9799d5a42)
+
+On this phase the implemented code will be tested making use of unitary tests:
+* Client Application:
+    
+  ![image](https://github.com/user-attachments/assets/6633019b-3c33-4c8c-9089-e801a3e51505)
+
+* Server Application:
+         
+  ![image](https://github.com/user-attachments/assets/385d581c-c114-4275-9817-38b103abb410)
