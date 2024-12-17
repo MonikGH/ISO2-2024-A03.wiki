@@ -13,6 +13,11 @@ For the testing part, as advised by our boss, I realised how badly we sometimes 
 
 In conclusion, I think we have done a good job and I am proud of the work we have done. I am sure that I will use the knowledge I have gained in this lab in the future and I am sure that I will remember this lab for a long time (for good or for bad). I am very grateful to my team for the work we have done, they are very good people and I am sure they will be very good professionals in the future.
 
+
+Despite all this, we may have made some mistakes or missed some things, and that is why:
+
+**Expected Mark Achieved: 9.3**
+
 # Rodrigo Palomares Céspedes
 
 # Antonio Huertos Soto
