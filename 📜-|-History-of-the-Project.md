@@ -89,7 +89,7 @@ Below is a detailed timeline of key events and milestones that have shaped our p
   - Incorrect commit labeling: Labels were mistakenly assumed to be reusable without proper research.
 
 
-### 🗓️ **[12/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes/_edit#meeting-minutes-8---12112024)**
+### 🗓️ **[12/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-8---12112024)**
 - 📌 **Key Points:**
   - Revised workload distribution and versioning approach: [Final Iteration 0 version](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230)
   - Corrected branching design for the client and server applications: [Second Version of Branching Design](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/a2009d2dd5cd8dee91f7e5fac1fcea54cb943528)
@@ -159,7 +159,7 @@ Below is a detailed timeline of key events and milestones that have shaped our p
   
   ![image](https://github.com/user-attachments/assets/2bdc460d-29e2-43b4-8c2e-f76283954c47)
 
-- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 19/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-5)
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 26/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-5)
   - Wiki pages need to be more visually appealing.
 
 ### 🗓️ **[03/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-12---03122024)**
