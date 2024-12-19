@@ -27,11 +27,12 @@ At the end of this page, you will find graphics illustrating how our final situa
     - High (1)
     - Medium (2)
     - Low (3) 
+  - Our first poor approach of Iteration 0 was created: [First Iteration 0 Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230/b7036d687aa908fc42fa737d4639bb9ee296d38a)
   - Encountered time constraints and scheduled an additional meeting.
 
 ### 🗓️ **[19/10/2024 - Extraordinary Meeting](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-3---19102024-extraordinary-meeting)**
 - 📌 **Key Points:**
-  - Organized functional requirements by actor and assigned unique identifiers.
+  - Organized functional requirements by actor and assigned unique identifiers. This has lead to: [Second Iteration 0 Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230-(v2.0)/80dd9cbfea259ae5c71c981c6f88e54a95ecf598)
   - Decided to develop both client and server applications with separate use cases. Since firstly, we did not take into account that our application is **multidevice**
      
     [Client Mapping](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#effort-estimation-for-the-server-application-of-the-mdx-cs)
@@ -45,7 +46,9 @@ At the end of this page, you will find graphics illustrating how our final situa
 
 ### 🗓️ **[22/10/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-4---22102024)**
 - 📌 **Key Points:**
-  - Updated priorities and clarified the timeline for the project.
+  - Updated priorities and clarified the timeline for the project. UC 10's priority 2 -> 3
+  - Creation of our first agenda version: [Excel File with our Agenda & Estimations](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0BUDASs-uReA0IeIAdujZP6w?e=ksixrU)
+> ⚠️**Note:** If you click on the link you will see that our initial planification had to change as a new team memeber will appear.
   - **Budget Rates Defined:**
     - Requirements Manager: €40/h
     - Analyst: €60/h
@@ -56,9 +59,13 @@ At the end of this page, you will find graphics illustrating how our final situa
 
 ### 🗓️ **[29/10/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-5---29102024)**
 - 📌 **Key Points:**
-  - Pairs have been deleted because they are not needed for this project. The idea is that everybody works on each phase of **RADIT**.
+  - Pairs have been deleted because they are not needed for this project. Our team has decided that everybody will work on each phase of **RADIT**.
+  - We assign iterations to the different team mebers except for Alban who is not working.
   - Our first branching approach will be created : [First Branching Design Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/716ef6697ef76f5f1468e4cb614cf07b49a69bd5) 
   - In meeting minutes a new space will be created for commenting our errors and things we have learnt.
+  - ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 29/10/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors)
+    - Meeting minutes should be elaborated just when the meeting is finished.
+    - Milestones were closed on 31/10/24 as we did not know how to close them from GitHub.
 ---
 
 ## ✨ Elaboration Phase
