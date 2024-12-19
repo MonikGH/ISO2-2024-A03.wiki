@@ -230,6 +230,9 @@ At the end of this page, you will find graphics illustrating how our final situa
 
 ![image](https://github.com/user-attachments/assets/9ff3aee9-bb73-46c6-9590-2173defc7d9b)
 
+![image](https://github.com/user-attachments/assets/23636852-3ae4-4b42-a5ff-cda964f7b495)
+
+![image](https://github.com/user-attachments/assets/f92c5c45-d201-4f48-9df1-c371a6108e17)
 
 ---
 
