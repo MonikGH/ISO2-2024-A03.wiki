@@ -48,6 +48,7 @@ Looking back, I feel proud of what I achieved. I started with a vision, and thou
 
 That said, no project is without its shortcomings. While I made mistakes, they became opportunities for growth, and I see them as stepping stones toward becoming a better developer.
 
-Expected Mark Achieved: 9.5
-This mark reflects not just the technical outcomes but also the learning curve, individual effort, and the personal growth I experienced throughout the course.
+The following mark reflects not just the technical outcomes but also the learning curve, individual effort, and the personal growth I experienced throughout the course.
+
+**Expected Mark Achieved: 9.5**
 
