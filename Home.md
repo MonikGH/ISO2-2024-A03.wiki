@@ -10,9 +10,12 @@
 
 In this wiki all information about our ISO II project can be found:
 
-* There is a [Branching Design page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design), in which we explain how are we managing the branches and commits, as well as the standarization for all commits.
-* In the [Meeting Minutes page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes) we document every topic treated in the weekly and extraordinary meetings.
-* An [Old Versions page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Old-versions) was created to document every change we do in the different pages of the wiki. It is important to remark that in this page only **modifications** are documented, not additions or updates. Previous errors are explanied and the modificaitons are justified.
+* There is a [Branching Design](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design), page in which we explain how are we managing the branches and commits, as well as the standarization for all commits.
+* In the [Meeting Minutes](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes) page we document every topic treated in the weekly and extraordinary meetings.
+* An [Old Versions](https://github.com/MonikGH/ISO2-2024-A03/wiki/Old-versions) page was created to document every change we do in the different pages of the wiki. It is important to remark that in this page only **modifications** are documented, not additions or updates. Previous errors are explanied and the modificaitons are justified.
+* There is a [Components History](https://github.com/MonikGH/ISO2-2024-A03/wiki/Components-History) page where general information about the components can be found, like its version and a brief description of what happend during its development.
+* An [Autoevaluation & Personal Opinion](https://github.com/MonikGH/ISO2-2024-A03/wiki/Autoevalution-&-Personal-Opinion) page in which each member of the group gives their impressions about the project as well as an autoevaluation with the mark each of the members thinks they deserve.
+* You also can find a page with the [History of the Project](https://github.com/MonikGH/ISO2-2024-A03/wiki/%F0%9F%93%9C-%7C-History-of-the-Project) in which every phase is documented and where everything that happened along the project can be found.
 * We have a page for each iteration, made by the person who developed it and in there you can find for every phase of the iteration the diagrams, screenshots and the time spent on it.
 
 A set of iterations has been asigned to each member*:
