@@ -34,3 +34,20 @@ Despite all this, we may have made some mistakes or missed some things, and that
 # Rodrigo Palomares Céspedes
 
 # Antonio Huertos Soto
+When I began the software engineering course, I had an idea of its importance, but I didn’t fully grasp the depth and breadth it would cover. At first glance, it seemed difficult to me because I treat all subjects equally, giving all I can to have satisfaction at the end of the course. However, as the course progressed, it became clear that the concepts seen in theory applied to the lab, developing good software by orchestrating a blend of design, testing, documentation, and project management to achieve a cohesive product.
+
+One of the key takeaways from this course was understanding that software engineering is a discipline rooted in structure and adaptability. The phrase "do well good software" resonates deeply now, as I’ve seen firsthand how each phase of the development lifecycle contributes to the overall success of a project. Beyond the technical aspects, this course reinforced the value of teamwork and communication, as a good project relies heavily on collective effort.
+
+In the lab, I learned to approach problems systematically. Planning was essential, and I gained a lot from setting up agendas, revising them weekly, and documenting every change meticulously. These practices taught me the value of traceability and accountability in a project, especially when unforeseen challenges arose. While these adjustments often meant extra work, they also prepared me for the reality of working in dynamic environments.
+
+Testing, a phase I had underestimated before, became one of the most enlightening parts of the course. Writing and executing test cases revealed flaws in my code and taught me to appreciate the necessity of rigorous testing plans. Techniques like boundary value analysis and equivalence partitioning became second nature, and I understood that if the earlier errors are caught, the better the overall project outcome. Testing isn’t just a checkpoint; it’s an ongoing process of refinement.
+
+Teamwork was another critical lesson. Working with others showed me how diverse perspectives enrich problem-solving. It wasn’t always smooth sailing; coordinating tasks, resolving conflicts, and staying aligned with shared goals required patience and adaptability. However, these challenges shaped a strong sense of camaraderie and collaboration, which I now recognize as indispensable in professional environments.
+
+Looking back, I feel proud of what I achieved. I started with a vision, and though there were moments of stress and uncertainty, I stayed focused and delivered a project that met the objectives I set out. The knowledge and experience gained here are invaluable, and I’m confident they will shape my future endeavors in software engineering, even though I am still deciding my intensification ;/.
+
+That said, no project is without its shortcomings. While I made mistakes, they became opportunities for growth, and I see them as stepping stones toward becoming a better developer.
+
+Expected Mark Achieved: 9.5
+This mark reflects not just the technical outcomes but also the learning curve, individual effort, and the personal growth I experienced throughout the course.
+
