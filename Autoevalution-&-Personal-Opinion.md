@@ -1,5 +1,17 @@
 # Mónica Novillo González
+I am not someone who typically leaves things to the last day, but I must admit that it has been challenging to strictly follow the agenda. As students, we have numerous responsibilities for other subjects, and I felt this was the most time-consuming subject of the course. This perception may not be due to the project's difficulty but rather the high standards we set for ourselves to deliver the best possible results. 
+
+Perhaps I am partly to blame, as I often take on more tasks than I can handle. As the team leader, I felt responsible for managing and preparing meeting minutes, structuring iteration pages, and ensuring smooth collaboration. Additionally, it was difficult to make everyone work as expected, leading to some challenges. Fortunately, these issues did not affect my personal relationships with team members, as we were mindful of separating work-related matters from personal ones, as discussed in class.
+
+When assigning pairs for tasks, I had to consider individual work styles, recognizing that some team members contributed more while others contributed less. This was particularly evident with Alban, who did not fully participate, and Diego, who worked at a slower pace than the rest of the team. Despite these challenges, we still had to pay them for their contributions, even though their support was minimal. It would have been beneficial to receive guidance on risk management in class to better navigate such situations throughout the project.
+
+Throughout the project, I compiled a list of errors from the meeting minutes, which served as a valuable learning tool. These lessons extended beyond Software Engineering, offering insights into personal growth and teamwork dynamics. 
+
+As discussed in class today, this laboratory experience evoked a wide range of emotions. As the leader, I bore the responsibility of communicating clearly, which sometimes led to disagreements. These situations were difficult, and I often questioned whether I was making the right decisions.
+
+Some teachers believe students should not receive a perfect score of 10, as it implies perfection, which is unattainable. However, I believe that in this project, a score of 10 would accurately reflect the effort we put into it and our continuous improvement. We did not settle for "good enough" but always strove to do better.
 **Expected Mark Achieved: 10**
+
 # Daniel Sánchez Castro
 
 # Carlos Naranjo Calderón
