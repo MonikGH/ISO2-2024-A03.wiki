@@ -1,4 +1,4 @@
-# 📜 | Project History: ISO2-2024-A03
+ISO2-2024-A03
 Below is a detailed timeline of key events and milestones that have shaped our project journey.
 
 If you click in whichever of the dates you will be redirected to the meeting done in that date!
