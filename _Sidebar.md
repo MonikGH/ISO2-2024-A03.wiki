@@ -1,6 +1,6 @@
 # Index
 
-- [🏠| Home Page](https://github.com/MonikGH/ISO2-2024-A03/wiki/%F0%9F%8F%A0%7C-Home)
+- [🏠| Home Page](https://github.com/MonikGH/ISO2-2024-A03/wiki)
 - [📊| History of the Project](https://github.com/MonikGH/ISO2-2024-A03/wiki/%F0%9F%93%9C-%7C-History-of-the-Project)
 - [📝|Meeting Minutes](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes)
 - [🔀|Branching Design](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design)
