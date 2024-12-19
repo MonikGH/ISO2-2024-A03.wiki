@@ -10,6 +10,7 @@ Throughout the project, I compiled a list of errors from the meeting minutes, wh
 As discussed in class today, this laboratory experience evoked a wide range of emotions. As the leader, I bore the responsibility of communicating clearly, which sometimes led to disagreements. These situations were difficult, and I often questioned whether I was making the right decisions.
 
 Some teachers believe students should not receive a perfect score of 10, as it implies perfection, which is unattainable. However, I believe that in this project, a score of 10 would accurately reflect the effort we put into it and our continuous improvement. We did not settle for "good enough" but always strove to do better.
+
 **Expected Mark Achieved: 10**
 
 # Daniel Sánchez Castro
