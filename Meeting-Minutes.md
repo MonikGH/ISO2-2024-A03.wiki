@@ -84,16 +84,17 @@ The meeting was called to order at 10:15 by Mónica Novillo González.
 ### Task 1: Mapping Functional Requirements to Use Cases
 - **Discussion:**
   - After the last lab session, our team decided to revisit the project statement for a more thorough review. We discussed the best approach to prioritize the use cases, focusing on starting with those that do not depend on others, enabling us to effectively manage dependencies across tasks.
-- **Outcome:**  The team collaboratively identified the functional requirements and mapped them to the use cases in a 1:1 relationship. During the meeting, we also established a prioritization system. Since Visual Paradigm allows only three priority levels {High, Medium, Low}, we assigned priorities from 1 to 3, where 1 corresponds to High and 3 to Low.
+- **Outcome:**  The team collaboratively identified the functional requirements and mapped them to the use cases in a 1:1 relationship. During the meeting, we also established a prioritization system. Since Visual Paradigm allows only three priority levels {High, Medium, Low}, we assigned priorities from 1 to 3, where 1 corresponds to High and 3 to Low. 
+As a result we have [functional requirements mapped ](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230/b7036d687aa908fc42fa737d4639bb9ee296d38a)
 
-## 3. Next Steps
+## 2. Next Steps
 Since our team did not have enough time that day to complete all the planned tasks, we decided to schedule another meeting before our weekly session to address the remaining issues. No specific tasks were assigned during this meeting due to time constraints.
 
-## 4. Next Meeting
+## 3. Next Meeting
 - **Date:** 19/10/2024  
 - **Time:** 10:00
 
-## 5. Adjournment
+## 4. Adjournment
 - **The meeting was adjourned at 11:18**.
 - Prepared by: 
     - Mónica Novillo González  
@@ -117,7 +118,7 @@ The meeting was called to order at 10:00 by Mónica Novillo González.
 ### Task 1: Changing the way we express Functional Requirements
 - **Discussion:**
   -  The team realized that the functional requirements were not numbered, which made it more difficult to reference them efficiently. We agreed that numbering them was essential for clarity and easier tracking.
-- **Outcome:**  The team organized the functional requirements by actor and assigned numbers to each, improving clarity and making future references more clear.
+- **Outcome:**  The team organized the functional requirements by actor and assigned numbers to each, improving clarity and making future references more clear: [Improved Mapping](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230-(v2.0)/80dd9cbfea259ae5c71c981c6f88e54a95ecf598)
 
 ### Task 2: Realization of the Need for Both a Client and Server Application
 - **Discussion:**
@@ -179,7 +180,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 
 ### Task 2: Calculating how long will the project last, when will the project be finished amd how much will the project cost
 - **Discussion:**
-  - Once our agenda is created, we have to calculate all these aspects.
+  - Once our agenda is created, we have to calculate all these aspects. 
 - **Outcome:** 
   - To determine the project's end date, we must sum up the estimated effort for all the tasks and consider the number of work hours available per day. 
   - For calculating the total cost of the project, we have decided to follow the same salary rates as listed in one of our exercises done in class:
@@ -188,7 +189,7 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
     - Designer -> 50€/h
     - Programmer -> 30€/h
     - Tester -> 20€/h
-  - We have summed up the costs of the first and last iterations to get the total project cost. These results have been published on the [Iteration 0 Wiki Page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230).
+  - We have summed up the costs of the first and last iterations to get the total project cost. These results have been published on the [Iteration 0 Wiki Page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230), as well as we have created an Excel File with the planification: 
 
 ## 3. Next Steps
 - There are no assigned tasks for next week as we need to clarify some questions with our teacher about the following steps:
@@ -610,7 +611,7 @@ During the most recent lab session, we observed an opportunity for improvement i
 #### **Outcome**
 - We have decided to incorporate more visual elements into our meeting minutes and wiki pages. This will improve clarity and engagement, making the information more accessible and easier to understand.
 
-### Task 4: Review of how working is going
+### Task 3: Review of how working is going
 - **Discussion:** 
    - Review of to see if we are under or over budget and how we are going to respect to agenda.
 - **Outcome:** 
