@@ -14,6 +14,29 @@ Some teachers believe students should not receive a perfect score of 10, as it i
 **Expected Mark Achieved: 10**
 
 # Daniel Sánchez Castro
+Since the beginning, I expected spending a lot of time on this lab, as it happened in Software Engineering 1 last year, but I did not expect that much. 
+
+When we started, I tried to do my best on all diagrams, completing all its cases and trying to do it perfect. Then, as a team, we realized this Lab was not about Designing, Coding and this stuff. It was aimed to work as a team, including some important aspects:
+* Human resources.
+* Team communication.
+* Team management.
+
+One of the biggest problems we faced as a team was the inconsistency of itself: departures made us raise again the agenda. At this point, we felt like all our work during 1 or 2 weeks was in vain.
+
+After telling these problems to my family, my mother told me a phrase that defines this work perfectly:
+> This is the real life. Extremely realistic. You will find some people not working, other people on sick leave.
+
+And she was correct, realistic work with traumatic experience included.
+
+The part about clocking (where I spent some time doing Excel pages) was very interesting, as we had to control when we entered (in order to be coherent with the vpp files) and when we finish. Also the ammount of time we spent, as we had to adjust (as much as possible) to the agenda.
+
+The feeling about "all our work was in vain" was repeated all over these 4 months, sometimes because we tried to go faster than our lectures, so we had to change the work we had done the previous week.
+
+Anyway, I learnt a lot on this lab thanks to our mistakes, so this is OK, as this is the main objective of the university: LEARNING.
+
+**Expected Mark Achieved: 9**
+
+
 
 # Carlos Naranjo Calderón
 When I first saw the content of this course, I automatically thought that it would be one of those subjects that, when you finish it, you think was not at all useless. The phrase "Do **well good** software" is something I have heard many times, but I never thought it was so important, and this lab has shown me that a project is not just about coding, but also about designing, testing, documenting and managing in a good way.
