@@ -6,7 +6,7 @@
 - [🔀|Branching Design](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design)
 - [🧩|Components History](https://github.com/MonikGH/ISO2-2024-A03/wiki/Components-History)
 - [🔙|Old Versions](https://github.com/MonikGH/ISO2-2024-A03/wiki/Old-versions)
-- [✔️| Autoevaluations & Personal Opinion](https://github.com/MonikGH/ISO2-2024-A03/wiki/Autoevalution-&-Personal-Opinion)
+- [✔️| Autoevaluations & Personal Opinion](https://github.com/MonikGH/ISO2-2024-A03/wiki/%E2%9C%94%EF%B8%8F%7C-Autoevalution-&-Personal-Opinion)
 
 ## Iterations
 ###
