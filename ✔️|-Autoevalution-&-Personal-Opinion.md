@@ -75,3 +75,8 @@ The following mark reflects not just the technical outcomes but also the learnin
 
 **Expected Mark Achieved: 9.5**
 
+***
+
+Phisical state of the group members by the end date of the project (because errors makes you stronger):
+
+![image](https://github.com/user-attachments/assets/9abf14ea-48ee-4a13-b825-4820d56f6522)
