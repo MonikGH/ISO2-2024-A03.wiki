@@ -205,7 +205,9 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González  
     - 22/10/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #5 - 29/10/2024
 [ISO_weekly_meetings_-_10-29-24.csv](https://github.com/user-attachments/files/17587652/ISO_weekly_meetings_-_10-29-24.csv)
 ### Participants (5)
@@ -226,8 +228,9 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 
 ### Task 2: Aligning on the Use of Branches
 - **Discussion:**
-
+  - Different branches are going to be needed for each iteration. 
 - **Outcome:** 
+  - We are going to have different branches, so we have to make a standarization about this and it would be a good idea to create a wiki page for it: [Branching Wiki Page](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design)
 
 ## 3. Next Steps
 * We need to complete the elaboration phase by November 15, requiring adjustments to our timeline and a revision of the project schedule. All changes have been updated in our Excel sheet, reflecting revised project end dates, costs, agenda, and estimated completion times.
@@ -246,7 +249,9 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González  
     - 29/10/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #6 - 03/11/2024
 [ISO's weekly meetings -11-03-24.csv](https://github.com/user-attachments/files/17610742/ISO.s.weekly.meetings.-11-03-24.csv)
 ### Participants (5)
@@ -292,7 +297,9 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González  
     - 03/11/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #7 - 05/11/2024
 [ISO's weekly meetings-11-05-24.csv](https://github.com/user-attachments/files/17635360/ISO.s.weekly.meetings-11-05-24.csv)
 ### Participants (5)
@@ -352,7 +359,9 @@ It can be seen that it6 has a 0% because it has not started yet.
 - Prepared by: 
     - Mónica Novillo González  
     - 05/11/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #8 - 12/11/2024
 
 ### Participants (6)
@@ -430,7 +439,9 @@ In our last lab session on 08/11/2023, the team expressed concerns about the cor
 - Prepared by: 
     - Mónica Novillo González  
     - 12/11/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #9 END OF ELABORATION PHASE - 15/11/2024
 
 ### Participants (5)
@@ -501,7 +512,9 @@ Ideally, the pages for elaboration phase must be by the end date of the elaborat
 - Prepared by: 
     - Daniel Sánchez Castro & Mónica Novillo González
     - 16/11/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #10 - 19/11/2024
 
 ### Participants (6)
@@ -562,7 +575,9 @@ The meeting was called to order at 15:30 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González
     - 16/11/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #11 - 26/11/2024
 
 ### Participants (5)
@@ -623,7 +638,9 @@ During the most recent lab session, we observed an opportunity for improvement i
 - Prepared by: 
     - Mónica Novillo González
     - 03/12/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #12 - 03/12/2024
 
 ### Participants (5)
@@ -686,7 +703,9 @@ By the way it is interesting to comment that by this date, we have finished all 
 - Prepared by: 
     - Mónica Novillo González
     - 03/12/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #13 - 10/12/2024
 
 ### Participants (5)
@@ -738,7 +757,9 @@ The meeting was called to order at 16:00 by Mónica Novillo González.
 - Prepared by: 
     - Mónica Novillo González
     - 10/12/2024
----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 # Meeting Minutes #14 - 13/12/2024 END OF CONSTRUCTION PHASE
 
 ### Participants (5)
