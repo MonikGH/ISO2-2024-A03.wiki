@@ -61,7 +61,6 @@ At the end of this page, you will find graphics illustrating how our final situa
 - 📌 **Key Points:**
   - Pairs have been deleted because they are not needed for this project. Our team has decided that everybody will work on each phase of **RADIT**.
   - We assign iterations to the different team mebers except for Alban who is not working.
-  - Our first branching approach will be created : [First Branching Design Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/716ef6697ef76f5f1468e4cb614cf07b49a69bd5) 
   - In meeting minutes a new space will be created for commenting our errors and things we have learnt.
   - ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 29/10/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors)
     - Meeting minutes should be elaborated just when the meeting is finished.
@@ -70,73 +69,167 @@ At the end of this page, you will find graphics illustrating how our final situa
 
 ## ✨ Elaboration Phase
 
-### 🗓️ **03/11/2024 - First Elaboration Meeting**
+### 🗓️ **[03/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-6---03112024)**
 - 📌 **Key Points:**
   - New team member announced but not yet onboarded.
-  - Standardized branch naming and commit formats.
-  - Completed Iteration 0 of the project.
-- ⏰ **Adjourned at 15:10.**
+  - Our first branching approach will be created as well as the standarization for it: [First Branching Design Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/716ef6697ef76f5f1468e4cb614cf07b49a69bd5) 
+  - Completed Iteration 0 of the project: [Fourth Iteration 0 Approach](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230-(v4.0)/8c44ff1da248e2b4dc6a2ad62c06640759d3c522)
 
-### 🗓️ **12/11/2024 - Progress Review**
+### 🗓️ **[05/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes/_edit#meeting-minutes-7---05112024)**
 - 📌 **Key Points:**
-  - Revised workload distribution and versioning approach.
-  - Corrected branching design for the client and server applications.
-  - Identified delays in Component #3 and planned adjustments.
-- ⏰ **Adjourned at 16:40.**
+  - We disscuss about Alban's issue as he was not working on the project.
+  - Creation of a progress bar to show how the project is going to respect to the estimated end of the project: 
+    
+    ![image](https://github.com/user-attachments/assets/c6cabee0-95a7-4b13-96a0-0002233c71e4)
 
-### 🗓️ **15/11/2024 - End of Elaboration Phase**
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 05/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-1)
+  - Premature task assignment: Tasks were assigned to a new team member before confirming their onboarding.
+  - Incorrect commit labeling: Labels were mistakenly assumed to be reusable without proper research.
+
+
+### 🗓️ **[12/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes/_edit#meeting-minutes-8---12112024)**
+- 📌 **Key Points:**
+  - Revised workload distribution and versioning approach: [Final Iteration 0 version](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230)
+  - Corrected branching design for the client and server applications: [Second Version of Branching Design](https://github.com/MonikGH/ISO2-2024-A03/wiki/Branching-design/a2009d2dd5cd8dee91f7e5fac1fcea54cb943528)
+  - Identified delays in Component #3 and planned adjustments.
+- 📊 **Progress Review:**
+  
+  ![image](https://github.com/user-attachments/assets/3805a149-a718-47cb-a7b4-2eeb0304d764)
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 12/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-2)
+    - Misunderstanding of Versioning: Incorrect versioning approach in Iteration 0.
+    - Imbalanced Workload Distribution: Uneven task distribution between Carlos and Rodrigo.  
+    - Incorrect Assumption About Applications: Sketched designs in Iteration 0 did not include both client and server applications.
+    - Incorrect Branching Model: Branching model did not separate client and server development.
+    - Design Phase Miscalculation: Underestimated time for Component #3 design, causing delays and budget overruns. 
+
+### 🗓️ **[15/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-9-end-of-elaboration-phase---15112024)**
 - 📌 **Key Points:**
   - Successfully completed the testing phase with JUnit.
   - Resolved Maven dependency issues and conflicts during branch merging.
-  - Began creating unified `.vpp` files for client and server systems.
-- ⏰ **Adjourned at 20:00.**
+  - Began creating unified `.vpp` files for client and server systems: 
+
+    [Visual Paradigm Files for Client](https://github.com/MonikGH/ISO2-2024-A03/tree/client/Visual-paradigm)
+
+    [Visual Paradigm Files for Server](https://github.com/MonikGH/ISO2-2024-A03/tree/server/Visual-paradigm)
+
+- 📊 **Progress Review:**
+  **ELABORATION PHASE FINISHED**
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 15/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-3)
+  - Incorrect Maven Archetypes: Spent excessive time converting them into `.jar` files due to improper setup.
+  - Late Upload of Meeting Minute: The meeting minute for 15/11/2023 was not uploaded on time due to extended work hours.
+  - Delayed Elaboration Phase Pages: Pages should ideally be completed by the end of the Elaboration Phase but will be ready before the Inception Phase starts.
+  - Unified .vpp Issues
+  - Incorrect Budget Estimation: Meeting hours were not accounted for, leading to an inaccurate budget.
+  - Wrong Implementation Directory: Source code was implemented in `src/main/java` instead of including only `.jar` files.
+  - Missed Milestone Closure: The Inception Phase's Milestone (03/11/2024) was not closed on time.
 
 ---
 
 ## 🛠️ Construction Phase
 
-### 🗓️ **19/11/2024 - Construction Kickoff**
+### 🗓️ **[19/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-10---19112024)**
 - 📌 **Key Points:**
   - Corrected textual analysis errors for client and server systems.
   - Improved documentation process by updating the wiki alongside commits.
   - Created a consolidated `.vpp` file for diagrams.
-- ⏰ **Adjourned at 17:09.**
 
-### 🗓️ **03/12/2024 - Progress Update**
-- 📌 **Key Points:**
-  - Redesigned budget reporting to show individual iteration performance.
-  - Balanced workload across iterations to align with the project agenda.
-  - Completed all iterations except 13 and 14.
-- ⏰ **Adjourned at 16:15.**
+- 📊 **Progress Review:**
 
-### 🗓️ **13/12/2024 - End of Construction Phase**
+  ![image](https://github.com/user-attachments/assets/e947aadf-2ed7-4dd8-841d-307861348bfa)
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 19/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-4)
+  - Incorrect Textual Analysis: The same Textual Analysis was applied to both the client and the server, which was incorrect as the "System Client" actor pertains only to the server.
+  - Inconsistent Documentation: Wiki pages were not updated concurrently with commits during the Elaboration Phase, leading to inconsistencies.
+
+### 🗓️ [26/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-11---26112024)
 - 📌 **Key Points:**
-  - Accepted and merged pull requests, resolving all conflicts.
-  - Documented management hours to better reflect the total effort.
-  - Learned valuable lessons about Maven, branching, and resource allocation.
-- ⏰ **Adjourned at 13:00.**
+  - Diego has left our team work and we have decided not to do his iterations because of a question of time. In real life, we will have to redo the agenda in order to fulfill with the deadline promised to our client.
+  - Improvement of our wiki page desing to make it more atractive.
+
+- 📊 **Progress Review:**
+  
+  ![image](https://github.com/user-attachments/assets/f7570454-5fb5-44a1-85ff-c50659457739)
+
+  
+  ![image](https://github.com/user-attachments/assets/2bdc460d-29e2-43b4-8c2e-f76283954c47)
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 19/11/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-5)
+  - Wiki pages need to be more visually appealing.
+
+### 🗓️ **[03/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-12---03122024)**
+- 📌 **Key Points:**
+  - Changed way in which data is represented.
+
+- 📊 **Progress Review:**
+  
+  ![image](https://github.com/user-attachments/assets/8fdce58b-3868-4cc2-b16d-1817804f639d)
+
+  
+  ![image](https://github.com/user-attachments/assets/682c3a37-3dc4-427a-9d84-70db981c3686)
+
+  
+  ![image](https://github.com/user-attachments/assets/fcaf68cc-464c-41f3-97be-17dfc6d617a2)
+
+  
+  ![image](https://github.com/user-attachments/assets/2392723d-c6a0-4e3e-83cc-7e89c339fcc0)
+
+
+### 🗓️ **[10/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-13---10122024)**
+- 📌 **Key Points:**
+  - Extra tasks hour imputation: copying to global `.vpp`, etc. -> 10€/h
+
+- 📊 **Progress Review:**
+  
+  ![image](https://github.com/user-attachments/assets/5833f47b-6786-4b00-9113-bbf46fade8b2)
+ 
+  ![image](https://github.com/user-attachments/assets/8e9d4a80-9dfd-4755-abf7-29321347b4da)
+ 
+  ![image](https://github.com/user-attachments/assets/f9ac53ba-10f0-4084-a33e-6258d6c3e4bb)
+
+  ![image](https://github.com/user-attachments/assets/3d155870-f2f6-497e-8141-84b87d34b0a5)
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 10/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-7)
+  - Meeting hours and extra tasks inputation hours were not took into account.
+
+### 🗓️ **[13/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-14---13122024-end-of-construction-phase)**
+- 📌 **Key Points:**
+  - Accepted pull requestes and fixed problems.
+
+- 📊 **Progress Review:**
+  
+  ![image](https://github.com/user-attachments/assets/8ebb7733-53ed-4a7f-95e6-531061b80a02)
+ 
+  ![image](https://github.com/user-attachments/assets/39d897d5-f322-4395-b7b9-8e32f2b3d562)
+ 
+  ![image](https://github.com/user-attachments/assets/168dd966-3c7c-4f1d-b4a3-dd0e178e86d1)
+
+  ![image](https://github.com/user-attachments/assets/9f1d2352-0909-4e87-bc03-8afca1efbeaa)
+
+- ❌ **ERRORS FROM WHICH WE HAVE LEARNT** : [errors found by 13/12/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#4-errors-8)
+  - No Hotfix Branch: A hotfix branch was not created to address errors, which deviates from best practices.
+  - Incomplete Graphics: Current graphics do not include "Management Hours," such as meetings and sub-tasks, resulting in inaccurate total effort representation.
+  - Initial Estimation Oversight: Hours required for handling management tasks were not initially estimated, leading to a learning experience.
+  - Incorrect Cost Allocation: Recent meeting minutes included hours worked by Alban and Diego, who did not complete the project with the team.
+  - Unfinished Iterations: Diego's incomplete iterations resulted in "lost money.
 
 ---
 
 ## 🎯 Transition Phase
 
-### 🗓️ **Next Steps**
-- **By 20/12/2024:**
-  - Add personal reflections to the wiki.
-  - Document the full project history.
-  - Enhance the wiki design for better readability.
-
-### 💡 **Lessons Learned**
-- Effective documentation and versioning are essential for maintaining clarity.
-- Proper workload distribution and tracking prevent delays.
-- Planning for secondary tasks like meetings is crucial for accurate budgeting.
+- 📊 **Progress Review:** **TRANSITION PHASE FINISHED ON 20/12/2024**
 
 ---
 
 ## 📊 Final Status
 - **Budget:** Under-cost due to efficient time management and balanced iterations.
-- **Completion:** On track with only minor pending tasks.
 - **Overall Outcome:** A collaborative and rewarding learning experience for all team members.
+
+![image](https://github.com/user-attachments/assets/60a97975-0d48-48cb-b6b8-0468eeee46ba)
+
+![image](https://github.com/user-attachments/assets/9ff3aee9-bb73-46c6-9590-2173defc7d9b)
+
 
 ---
 
