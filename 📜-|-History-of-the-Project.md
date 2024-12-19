@@ -1,9 +1,9 @@
 ISO2-2024-A03
 Below is a detailed timeline of key events and milestones that have shaped our project journey.
 
-If you click in whichever of the dates you will be redirected to the meeting done in that date!
+> ⚠️**Note:** If you click in whichever of the dates you will be redirected to the meeting done in that date!
 
-At the end of this page, you will find graphics illustrating how our final situation has turned out. These visuals provide a clear overview of the project's progress, including budget performance and workload distribution across all iterations.
+> ⚠️**Note:** At the end of this page, you will find graphics illustrating how our final situation has turned out. These visuals provide a clear overview of the project's progress, including budget performance and workload distribution across all iterations. In addition links to all of our generated materials will be provided.
 
 ***
 
@@ -38,6 +38,8 @@ At the end of this page, you will find graphics illustrating how our final situa
     [Client Mapping](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#effort-estimation-for-the-server-application-of-the-mdx-cs)
 
     [Server Mapping](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#effort-estimation-for-the-client-application-of-the-mdx-cs)
+
+> ⚠️**Note:** It is a multidevice system, but as simplification we will **only develop a desktop application**.
 
   - **Roles Updated:**
     - Analysts: Carlos & Alban
@@ -148,6 +150,8 @@ At the end of this page, you will find graphics illustrating how our final situa
   - Diego has left our team work and we have decided not to do his iterations because of a question of time. In real life, we will have to redo the agenda in order to fulfill with the deadline promised to our client.
   - Improvement of our wiki page desing to make it more atractive.
 
+> ⚠️**Note:** Iterations 7, 12 and 15 will not be developed due to Diego left. As it is a classroom example this would be possible. In real life, we would have to modify the agenda and give to the client the final project. If not, our client will not trust on our company nor our services.
+
 - 📊 **Progress Review:**
   
   ![image](https://github.com/user-attachments/assets/f7570454-5fb5-44a1-85ff-c50659457739)
@@ -212,8 +216,8 @@ At the end of this page, you will find graphics illustrating how our final situa
   - Incomplete Graphics: Current graphics do not include "Management Hours," such as meetings and sub-tasks, resulting in inaccurate total effort representation.
   - Initial Estimation Oversight: Hours required for handling management tasks were not initially estimated, leading to a learning experience.
   - Incorrect Cost Allocation: Recent meeting minutes included hours worked by Alban and Diego, who did not complete the project with the team.
-  - Unfinished Iterations: Diego's incomplete iterations resulted in "lost money.
-
+  - Unfinished Iterations: Diego's incomplete iterations resulted in "lost money".
+> ⚠️**Note:** We initially estimated the hours and price under the assumption that everything would proceed smoothly. However, some unforeseen issues have arisen, such as the omission of management hours in our estimation and the departure of Diego, which were not accounted for in the initial plan. All this has happened because we did not make **Risk Management**.
 ---
 
 ## 🎯 Transition Phase
