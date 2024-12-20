@@ -55,6 +55,19 @@ Despite all this, we may have made some mistakes or missed some things, and that
 **Expected Mark Achieved: 9.3**
 
 # Rodrigo Palomares Céspedes
+Since the beginning of the subject, my expectations for it were to learn a further extension on the subject ISO 1 of second course (Software Engineering 1) and get stronger in most of my technical skills. But I was quite surprised when I found out that this subject was more about management and soft skills rather than what I had in mind.
+
+I consider that this lab project might be one of the most usefull we'll ever experience in the University, since I think this is the one which is closest to an actual work as a Junior Software Engineer. We've  faced many challenges since we hadn't the whole knowledge since the beggining and we had to restructure the whole project as many times as we learnt any new stuff needed for it, but I personally consider that this is the best method to ACTUALLY learn things and see its further application.
+
+For my personal case, this project has been the most time-demanding one, beeing quite a trouble to make compatible this project with my lifestyle and the rest of the subjects and works. This last point reffered to some personal characteristics of mine, like my enhanced academic performance during night or other stuff not related to academic purposes like sport. But overall, one of the most important things I've learn with this lab is (skipping all the management abilities and every aspect related to maven projects) the importance of going a good individual work in order to make the "team machine" work propperly. Overall, I feel very proud of my work in this lab, maybe I would be a bit prouder if I reviewed some of the technical skills to make the different phases at the begining since I didn't remember some things and did them wrongly, and also organizing myself better since I've always had problems with this in my daily life.
+
+As for the calification of our lab project, I think that in spite of some expected difficulties like the "learning barrier" that I mentioned before or the fact that 2 of our teammates didn't work in our project, we did a good overall work, I think we were quite envolved with the project and kept it as professional and pretty as we could. To conclude this, to see reflected all of this work in our marks I think that a score of 9 would be more than enough to reflect all of our working hours spent in this project.
+
+Finally, I would like to give some suggestions to improve the subject and of course this lab, like maybe not leaving totally behind the technical knowledge, which I already know that in ISO 1 tought us very well, but I've felt a lack of importance in this aspect, which I think maybe should take more value to not lose practice in the future.
+
+**Expected Mark Achieved: 9**
+
+ 
 
 # Antonio Huertos Soto
 When I began the software engineering course, I had an idea of its importance, but I didn’t fully grasp the depth and breadth it would cover. At first glance, it seemed difficult to me because I treat all subjects equally, giving all I can to have satisfaction at the end of the course. However, as the course progressed, it became clear that the concepts seen in theory applied to the lab, developing good software by orchestrating a blend of design, testing, documentation, and project management to achieve a cohesive product.
