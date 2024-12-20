@@ -226,7 +226,7 @@ Below is a detailed timeline of key events and milestones that have shaped our p
 
 ---
 
-## 📊 Final Status
+## 📊 Final Economical Status
 - **Budget:** Under-cost due to efficient time management and balanced iterations.
 - **Overall Outcome:** A collaborative and rewarding learning experience for all team members.
 
@@ -239,5 +239,13 @@ Below is a detailed timeline of key events and milestones that have shaped our p
 ![image](https://github.com/user-attachments/assets/f92c5c45-d201-4f48-9df1-c371a6108e17)
 
 ![image](https://github.com/user-attachments/assets/0654f233-233b-4607-8495-7f2591d342f8)
+
+## 🧑🏻‍💻 Final Software Status
+- **Client Application:**
+  - Successfully implemented on [GitHub](https://github.com/MonikGH/ISO2-2024-A03/tree/client/Maven-project)
+  - Visual Paradigm File: [Client Application](https://github.com/MonikGH/ISO2-2024-A03/tree/client/Visual-paradigm)
+- **Server Application:**
+  - Successfully implemented on [GitHub](https://github.com/MonikGH/ISO2-2024-A03/tree/server/Maven-project)
+  - Visual Paradigm File: [Server Application](https://github.com/MonikGH/ISO2-2024-A03/tree/server/Maven-project)
 ---
 
