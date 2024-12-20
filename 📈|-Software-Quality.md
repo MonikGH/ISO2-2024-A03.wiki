@@ -25,8 +25,9 @@ We ensure that all functional requirements specified are implemented and validat
 
   [Use Case Priority Client Application](https://github.com/MonikGH/ISO2-2024-A03/wiki/Iteration-%230#effort-estimation-for-the-client-application-of-the-mdx-cs)
 
-  ![image](https://github.com/user-attachments/assets/46a23f2c-7226-40f6-804e-590d8bcc0a6b)
+  ![image](https://github.com/user-attachments/assets/46a23f2c-7226-40f6-804e-590d8bcc0a6b) 
 
+  [Kanban Project](https://github.com/users/MonikGH/projects/2)
 
 ### Functional Correctness
 JUnit will be applied to create precise unit tests for each function:
