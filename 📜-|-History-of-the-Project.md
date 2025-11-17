@@ -49,7 +49,7 @@ Below is a detailed timeline of key events and milestones that have shaped our p
 ### 🗓️ **[22/10/2024](https://github.com/MonikGH/ISO2-2024-A03/wiki/Meeting-Minutes#meeting-minutes-4---22102024)**
 - 📌 **Key Points:**
   - Updated priorities and clarified the timeline for the project. UC 10's priority 2 -> 3
-  - Creation of our first agenda version: [Excel File with our Agenda & Estimations](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/EQBhj49NGslIsUfEE_qEiO0BUDASs-uReA0IeIAdujZP6w?e=ksixrU)
+  - Creation of our first agenda version: [Excel File with our Agenda & Estimations](https://pruebasaluuclm-my.sharepoint.com/:x:/g/personal/daniel_sanchez55_alu_uclm_es/IQAAYY-PTRrJSLFHxBP6hIjtAa-MiyCgHKKO72yDQmZwnr8)
 > ⚠️**Note:** If you click on the link you will see that our initial planification had to change as a new team memeber will appear.
   - **Budget Rates Defined:**
     - Requirements Manager: €40/h
